@@ -1,0 +1,98 @@
+{
+ "t01_phone_worried.png": {
+  "mtime": 1796572950.8258517,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t01_phone_worried_open.png": {
+  "mtime": 1796573061.7659872,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t02_asking.png": {
+  "mtime": 1796573228.225266,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t02_asking_open.png": {
+  "mtime": 1796573263.2108197,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t03_confused.png": {
+  "mtime": 1796573317.5067172,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t04_shocked.png": {
+  "mtime": 1796573497.0710938,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t06_sad.png": {
+  "mtime": 1796573697.9324217,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t07_thinking.png": {
+  "mtime": 1796573717.0348868,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t08_mind_blown.png": {
+  "mtime": 1796573728.4829073,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t09_relieved.png": {
+  "mtime": 1796573740.2068243,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t10_nodding.png": {
+  "mtime": 1796573958.475759,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t10_nodding_open.png": {
+  "mtime": 1796573970.166097,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t11_thumbs_up.png": {
+  "mtime": 1796573992.3748052,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t12_listening.png": {
+  "mtime": 1796574008.3148222,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t12_listening_blink.png": {
+  "mtime": 1796574204.1030915,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "t13_point_up.png": {
+  "mtime": 1796574216.58408,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ }
+}

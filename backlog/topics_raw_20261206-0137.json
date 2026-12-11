@@ -1,0 +1,1715 @@
+{
+  "created": "2026-12-06T01:37:37+05:30",
+  "topics": [
+    {
+      "angle": "IndiGo keeps seat costs ultra-low through massive bulk Airbus orders, sale-and-leaseback gains, and rapid aircraft turnaround times while rivals struggle with fleet complexity.",
+      "id": "T02",
+      "key_sources": [
+        "InterGlobe Aviation (IndiGo) FY26 annual report",
+        "DGCA monthly domestic air traffic reports",
+        "CAPA India aviation outlook"
+      ],
+      "notes": "Keep the Adani airport cross-ownership debate strictly factual around OMDA rules without taking sides.",
+      "pillar": "india_inc",
+      "question": "Why does IndiGo stay profitable while most Indian airlines struggle or go bankrupt?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Airlines Doobti Hain, Par IndiGo Itna Profit Kaise Kamata Hai?",
+      "why_now": "IndiGo and Air India together control over 90% of domestic traffic in 2026 amid policy debate over airport operators investing in airlines.",
+      "yt_query": "indigo airline profit business model",
+      "demand": 5,
+      "gap": 4,
+      "outlier": 4,
+      "median_views": 1123136,
+      "top_video_views": 11749461,
+      "top_video_age_months": 32,
+      "top_video_url": "https://youtu.be/Nh6MEokyaSM",
+      "strong_videos": 9,
+      "top_video": {
+        "title": "How Airlines Make Money? | How to get Cheapest Tickets? | Case Study | Dhruv Rathee",
+        "channel": "Dhruv Rathee",
+        "views": 11749461
+      },
+      "fit": 5,
+      "score": 94.0
+    },
+    {
+      "angle": "Stock exchanges operate like toll booths on every buy and sell order, earning from transaction charges, market data feeds, clearing float, and listing fees regardless of market direction.",
+      "id": "T16",
+      "key_sources": [
+        "NSE / BSE FY26 annual reports and investor presentations",
+        "SEBI annual report and F&O regulatory circulars",
+        "CDSL / NSDL annual reports"
+      ],
+      "notes": "Avoid any stock-price commentary on BSE or NSE IPO valuation; focus strictly on exchange revenue mechanics.",
+      "pillar": "paise_ka_system",
+      "question": "How do stock exchanges like NSE and BSE earn money on every single trade whether investors win or lose?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Stock Market Upar Jaye Ya Neeche, NSE Har Trade Se Kaise Kamata?",
+      "why_now": "SEBI's tighter F&O contract size and intraday surveillance rules reshaped retail derivative volumes in 2026 alongside ongoing NSE IPO anticipation.",
+      "yt_query": "nse bse paisa kaise kamata hai",
+      "demand": 4,
+      "gap": 4,
+      "outlier": 5,
+      "median_views": 967068,
+      "top_video_views": 6113200,
+      "top_video_age_months": 31,
+      "top_video_url": "https://youtu.be/GswqxJzK_lM",
+      "strong_videos": 10,
+      "top_video": {
+        "title": "Google Se Paisa Kaise Kamaye 2025 || Paise Kaise Kamaye || Paise Kaise Kamaye Google Se",
+        "channel": "A2Z PROCESS",
+        "views": 6113200
+      },
+      "fit": 5,
+      "score": 91.0
+    },
+    {
+      "angle": "Long car waiting lists aren't always pure factory shortages—automakers balance limited variant production, dealer inventory allocation, and high-margin top-trim prioritization to protect pricing power and avoid discounts.",
+      "id": "T27",
+      "key_sources": [
+        "SIAM (Society of Indian Automobile Manufacturers) wholesale & dispatch data",
+        "FADA (Federation of Automobile Dealers Associations) inventory reports",
+        "Maruti Suzuki / Mahindra & Mahindra FY26 annual reports"
+      ],
+      "notes": "Explain manufacturing capacity planning and trim mix fairly without claiming intentional customer deception.",
+      "pillar": "big_events",
+      "question": "Why do popular Indian SUVs have 6-month waiting lists even when car factories produce millions of units?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Nayi Car Par 6 Mahine Ki Waiting List Asli Hai Ya Strategy?",
+      "why_now": "",
+      "yt_query": "car waiting period business strategy india",
+      "demand": 4,
+      "gap": 5,
+      "outlier": 4,
+      "median_views": 470427,
+      "top_video_views": 629911,
+      "top_video_age_months": 38,
+      "top_video_url": "https://youtu.be/wu8oFS1BgDo",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "How To Get Best Offer On New Car — Step-By-Step Guide To Negotiate Like #ProfM",
+        "channel": "V3Cars",
+        "views": 629911
+      },
+      "fit": 5,
+      "score": 91.0
+    },
+    {
+      "angle": "Big-budget Indian filmmakers de-risk theatrical flops by selling satellite, digital OTT, and music rights upfront—often recovering 60–75% of the budget before a single cinema ticket is sold.",
+      "id": "T26",
+      "key_sources": [
+        "FICCI-EY Media & Entertainment Report (film segment breakdown)",
+        "Ormax Media theatrical & OTT rights reports",
+        "Saregama / Tips Music / T-Series licensing disclosures"
+      ],
+      "notes": "Focus on deal structures (non-theatrical vs theatrical) rather than gossip around specific stars or box-office disputes.",
+      "pillar": "big_events",
+      "question": "How do producers of big-budget Indian movies recover most of their costs before release day?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Movie Release Se Pehle Hi Producers Profit Mein Kaise Aa Jaate?",
+      "why_now": "",
+      "yt_query": "movie ott rights producers profit model",
+      "demand": 5,
+      "gap": 5,
+      "outlier": 2,
+      "median_views": 1117469,
+      "top_video_views": 8517782,
+      "top_video_age_months": 40,
+      "top_video_url": "https://youtu.be/vKcHKPB-Tlo",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "How Bollywood Movies Earn Money?",
+        "channel": "Nitish Rajput",
+        "views": 8517782
+      },
+      "fit": 4.8,
+      "score": 89.4
+    },
+    {
+      "angle": "Nearly all international internet and AI traffic travels through privately funded undersea fiber-optic cables rather than satellites, making coastal landing stations in Mumbai, Chennai, and now Vizag geopolitical and economic choke points.",
+      "id": "T30",
+      "key_sources": [
+        "Google \"America-India Connect\" Visakhapatnam subsea announcement (2026)",
+        "TRAI Consultation Papers on Submarine Cable Landing Stations",
+        "TeleGeography Submarine Cable Map & Tata Communications annual report"
+      ],
+      "notes": "Great visual potential with cable route maps and repair-ship logistics.",
+      "pillar": "global_tech",
+      "question": "How do undersea fiber-optic cables carry 99% of India's global internet data, and who pays to lay them?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Samundar Ke Neeche Cables Se India Ka Internet Kaise Chalta Hai?",
+      "why_now": "In 2026, Google announced a new Visakhapatnam subsea gateway under its $15 billion India plan linking India directly to Singapore, South Africa, and Australia.",
+      "yt_query": "undersea internet cables india kaise kaam karta hai",
+      "demand": 3,
+      "gap": 5,
+      "outlier": 5,
+      "median_views": 241761,
+      "top_video_views": 22624308,
+      "top_video_age_months": 110,
+      "top_video_url": "https://youtu.be/6epiGBMXBDs",
+      "strong_videos": 6,
+      "top_video": {
+        "title": "How INTERNET Works via Cables in Hindi | Who Owns The Internet ? | Submarine Cables Map in INDIA",
+        "channel": "SidTalk",
+        "views": 22624308
+      },
+      "fit": 4.8,
+      "score": 86.4
+    },
+    {
+      "angle": "Local final assembly saves import tariffs and builds jobs, but high-value chips, displays, and camera modules are still imported—and Apple makes most of its profit from high-margin global hardware pricing and App Store/iCloud services.",
+      "id": "T32",
+      "key_sources": [
+        "Apple Inc. FY26 10-K filing (Products vs Services gross margin)",
+        "ICEA (India Cellular & Electronics Association) smartphone export & PLI data",
+        "Ministry of Electronics & IT (MeitY) PLI scheme reports"
+      ],
+      "notes": "Verify India domestic value-addition percentages from MeitY / ICEA reports rather than guessing.",
+      "pillar": "global_tech",
+      "question": "If iPhones are assembled in India now, why don't they cost much less—and how much of an iPhone is actually made here?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Made-in-India iPhone Sasta Kyun Nahi Hota? Supply Chain Truth",
+      "why_now": "",
+      "yt_query": "made in india iphone sasta kyun nahi hai",
+      "demand": 4,
+      "gap": 5,
+      "outlier": 2,
+      "median_views": 631915,
+      "top_video_views": 1134399,
+      "top_video_age_months": 77,
+      "top_video_url": "https://youtu.be/ABPEHDqU9RM",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "iPhone इतना महंगा क्यों है ? | why iphone is so costly (in Hindi)",
+        "channel": "Factube World",
+        "views": 1134399
+      },
+      "fit": 5,
+      "score": 85.0
+    },
+    {
+      "angle": "Since 24K gold rates are standardized, jewellers earn thin margins on plain gold coins and make their real profits from making charges, wastage formulas, and high-margin diamond-studded designs.",
+      "id": "T18",
+      "key_sources": [
+        "Titan Company (Tanishq) / Kalyan Jewellers FY26 annual reports",
+        "World Gold Council India gold demand reports",
+        "BIS hallmarking and HUID consumer guidelines"
+      ],
+      "notes": "Avoid alleging unfair practices by any specific jeweller; explain standard industry studded-ratio and making-charge economics.",
+      "pillar": "paise_ka_system",
+      "question": "If gold costs the same everywhere, why do final jewellery bills vary wildly across stores?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Gold Rate Sab Jagah Same Hai, Par Jewellery Bills Alag Kyun?",
+      "why_now": "",
+      "yt_query": "jewellery making charges business model india",
+      "demand": 2,
+      "gap": 5,
+      "outlier": 5,
+      "median_views": 54723,
+      "top_video_views": 3668793,
+      "top_video_age_months": 44,
+      "top_video_url": "https://youtu.be/sjyEeEBt0Mw",
+      "strong_videos": 3,
+      "top_video": {
+        "title": "Kalyan Jewellers | Business Case Study  Finally Revealed | Rahul malodia",
+        "channel": "CA Rahul Malodia",
+        "views": 3668793
+      },
+      "fit": 5,
+      "score": 82.0
+    },
+    {
+      "angle": "Amul acts as a farmer-owned cooperative federation that eliminates corporate equity payouts and middlemen, returning roughly 80% of the consumer rupee to dairy farmers while maintaining massive cold-chain scale.",
+      "id": "T04",
+      "key_sources": [
+        "GCMMF (Amul) annual report and turnover disclosures",
+        "NDDB (National Dairy Development Board) dairy statistics",
+        "CRISIL / ICRA Indian dairy sector reports"
+      ],
+      "notes": "Verify exact farmer-payout percentage from the latest GCMMF annual report before scripting.",
+      "pillar": "india_inc",
+      "question": "How does Amul return most of its revenue to farmers while keeping milk and butter cheaper than corporate rivals?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Amul Farmers Ko 80% Paisa Dekar Bhi Itna Sasta Kaise Hai?",
+      "why_now": "",
+      "yt_query": "amul business model kaise kaam karta hai",
+      "demand": 3,
+      "gap": 5,
+      "outlier": 4,
+      "median_views": 217268,
+      "top_video_views": 10048787,
+      "top_video_age_months": 50,
+      "top_video_url": "https://youtu.be/1CR3hS5Y-PI",
+      "strong_videos": 6,
+      "top_video": {
+        "title": "How Amul Saved India | The Untold Story of White Revolution | Dhruv Rathee",
+        "channel": "Dhruv Rathee",
+        "views": 10048787
+      },
+      "fit": 4.6,
+      "score": 81.8
+    },
+    {
+      "angle": "Your ₹2 card swipe doesn't pay for the buffet—card issuers, Visa/Mastercard/RuPay, and airport concessionaires pay lounge operators around ₹800–₹1,200 per visit as a customer acquisition cost for high-spending travelers.",
+      "id": "T17",
+      "key_sources": [
+        "DreamFolks Services annual report and investor presentations",
+        "Adani Airport Holdings / GMR Airports non-aero revenue disclosures",
+        "Visa / Mastercard / NPCI lounge program disclosures"
+      ],
+      "notes": "Do not name or promote specific credit cards for lounge access; stick to the B2B billing chain.",
+      "pillar": "paise_ka_system",
+      "question": "Who pays for the food and drinks when you enter an airport lounge for ₹2?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Airport Lounge Sirf ₹2 Mein Kaise Milta Hai? Asli Economics",
+      "why_now": "",
+      "yt_query": "airport lounge 2 rupees kaise milta hai",
+      "demand": 2,
+      "gap": 5,
+      "outlier": 5,
+      "median_views": 40132,
+      "top_video_views": 1000547,
+      "top_video_age_months": 61,
+      "top_video_url": "https://youtu.be/iN9RTr3cm4M",
+      "strong_videos": 3,
+      "top_video": {
+        "title": "Free Credit Card Debit Card Airport Lounge Access | How to use free Airport Lounge",
+        "channel": "MallicK TecH",
+        "views": 1000547
+      },
+      "fit": 4.8,
+      "score": 80.4
+    },
+    {
+      "angle": "Airlines slice every plane cabin into dozens of hidden fare buckets managed by real-time yield algorithms, while charging extra for seat selection, priority boarding, and bags so leisure flyers subsidize last-minute business travelers—and vice versa.",
+      "id": "T45",
+      "key_sources": [
+        "IndiGo / SpiceJet ancillary revenue per passenger disclosures (annual reports)",
+        "DGCA airfare monitoring and fare-bucket advisories",
+        "IATA airline revenue management & ancillary revenue reports"
+      ],
+      "notes": "Keep clear distinction between real inventory-bucket pricing and browser-cookie myths.",
+      "pillar": "dimaag_ka_khel",
+      "question": "Why do two people sitting next to each other on the same flight pay wildly different ticket prices?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Flight Ticket Har Ghante Mehngi Kyun Hoti Hai? Seat Pricing",
+      "why_now": "",
+      "yt_query": "flight ticket price kaise badhta hai algorithm",
+      "demand": 2,
+      "gap": 4,
+      "outlier": 5,
+      "median_views": 73589,
+      "top_video_views": 129349,
+      "top_video_age_months": 17,
+      "top_video_url": "https://youtu.be/iiVKUk3s_RQ",
+      "strong_videos": 1,
+      "top_video": {
+        "title": "Meesho Price कैसे बढ़ाये ? How to change Meesho Price for my listing? How to Find Meesho Product id?",
+        "channel": "ECommerce Algorithm",
+        "views": 129349
+      },
+      "fit": 5,
+      "score": 79.0
+    },
+    {
+      "angle": "Asset management companies charge a daily percentage fee (TER) on total assets under management regardless of whether your portfolio goes up or down, turning sticky monthly SIPs into predictable annuity revenue.",
+      "id": "T15",
+      "key_sources": [
+        "SEBI (Mutual Funds) Regulations, 2026",
+        "AMFI monthly SIP and AUM industry data",
+        "HDFC AMC / Nippon Life India AMC FY26 annual reports"
+      ],
+      "notes": "Do not recommend specific funds or give investment advice; explain only how AMC fee math and SEBI rules work.",
+      "pillar": "paise_ka_system",
+      "question": "How do mutual fund companies make steady profits even during a stock market downturn?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 4
+      },
+      "title_hinglish": "Mutual Fund Companies Market Girne Par Bhi Kaise Kamati Hain?",
+      "why_now": "SEBI's overhauled Mutual Fund Regulations, 2026 took effect in April 2026, introducing Life Cycle Funds, a 50% thematic overlap cap, and the MF Lite regime.",
+      "yt_query": "mutual fund company kaise kamati hai",
+      "demand": 2,
+      "gap": 5,
+      "outlier": 5,
+      "median_views": 43472,
+      "top_video_views": 5977263,
+      "top_video_age_months": 59,
+      "top_video_url": "https://youtu.be/leIiFgI79Ek",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "How Banks Earn Money? | Business Model of Banks | Dhruv Rathee",
+        "channel": "Dhruv Rathee",
+        "views": 5977263
+      },
+      "fit": 4.6,
+      "score": 78.8
+    },
+    {
+      "angle": "Giving away 15 GB of free Gmail, Drive, and Photos hooks users into building years of un-migratable memories, creating an ultra-sticky, 80%+ margin recurring cloud subscription funnel once storage fills up.",
+      "id": "T35",
+      "key_sources": [
+        "Alphabet Inc. annual report (Google Subscriptions, Platforms & Devices)",
+        "Google One pricing tiers in India",
+        "IDC / Gartner consumer cloud storage reports"
+      ],
+      "notes": "Purely business-model teardown of freemium switching costs; zero sensitivity risk.",
+      "pillar": "global_tech",
+      "question": "How does giving away 15 GB of free Gmail and Google Photos turn into a massive subscription cash machine?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Free Gmail Aur Photos Dekar Google Cloud Se Kaise Kamata Hai?",
+      "why_now": "",
+      "yt_query": "google one free storage business model",
+      "demand": 2,
+      "gap": 4,
+      "outlier": 5,
+      "median_views": 89684,
+      "top_video_views": 262700,
+      "top_video_age_months": 13,
+      "top_video_url": "https://youtu.be/tA_G_YyMQ1M",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "Jio FREE Google AI Pro Subscription 🔥 FREE 2TB Google Drive Storage & Gemini Pro ✅ Redeem Process",
+        "channel": "KK World",
+        "views": 262700
+      },
+      "fit": 4.8,
+      "score": 77.4
+    },
+    {
+      "angle": "Asian Paints dominates Indian homes not because of paint chemistry alone, but because it bypassed wholesalers to put computerized tinting machines directly inside 70,000+ neighborhood hardware shops.",
+      "id": "T09",
+      "key_sources": [
+        "Asian Paints FY26 annual report and investor presentations",
+        "Grasim (Birla Opus) / Berger Paints financial disclosures",
+        "CRISIL decorative paints industry reports"
+      ],
+      "notes": "Frame competition from new entrants like Birla Opus objectively using market-share and dealer-reach disclosures.",
+      "pillar": "india_inc",
+      "question": "How does Asian Paints defend its massive market share even when wealthy conglomerates launch rival paint brands?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Naye Rivals Aakar Bhi Asian Paints Ko Kyun Nahi Hara Paate?",
+      "why_now": "",
+      "yt_query": "asian paints monopoly business model",
+      "demand": 2,
+      "gap": 5,
+      "outlier": 3,
+      "median_views": 64492,
+      "top_video_views": 688007,
+      "top_video_age_months": 60,
+      "top_video_url": "https://youtu.be/jGT6ob8hV6M",
+      "strong_videos": 4,
+      "top_video": {
+        "title": "How Asian Paints Destroyed British Giants and Built a ₹30,000 Crore Empire? : Indian Monopolies EP 1",
+        "channel": "Think School",
+        "views": 688007
+      },
+      "fit": 4.8,
+      "score": 74.4
+    },
+    {
+      "angle": "AI data centers consume colossal amounts of electricity and water, so Indian conglomerates with captive renewable power and coastal land can lease compute capacity to global tech giants at infrastructure-grade returns.",
+      "id": "T06",
+      "key_sources": [
+        "Adani Enterprises / AdaniConneX investor disclosures",
+        "Reliance Industries FY26 annual report",
+        "MeitY and NITI Aayog India data center reports"
+      ],
+      "notes": "Focus strictly on grid capacity, renewable power pairing, and hyperscaler leases rather than political narratives.",
+      "pillar": "india_inc",
+      "question": "Why are Reliance and Adani racing to build gigawatt-scale AI data centers across India?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 4,
+        "explainability": 4,
+        "safety": 4,
+        "visual": 5
+      },
+      "title_hinglish": "Reliance Aur Adani Data Centers Par Billions Kyun Laga Rahe?",
+      "why_now": "In 2026, AdaniConneX anchored Google's 1 GW Vizag AI hub while Reliance partnered with Meta on a 168 MW Jamnagar AI center.",
+      "yt_query": "india data center business reliance adani",
+      "demand": 3,
+      "gap": 3,
+      "outlier": 4,
+      "median_views": 137580,
+      "top_video_views": 593623,
+      "top_video_age_months": 13,
+      "top_video_url": "https://youtu.be/Ho7yc-gDcd0",
+      "strong_videos": 4,
+      "top_video": {
+        "title": "Ambani & Adani's AI Data Centres Spark India's Growing WATER SCARCITY",
+        "channel": "Think School",
+        "views": 593623
+      },
+      "fit": 4.4,
+      "score": 74.2
+    },
+    {
+      "angle": "Gold loan NBFCs lend instantly without income proof because high-purity gold jewelry serves as liquid collateral with strict LTV caps and fast auction recovery rules.",
+      "id": "T11",
+      "key_sources": [
+        "RBI Lending Against Gold and Silver Collateral Directions (2026)",
+        "Muthoot Finance FY26 annual report",
+        "Manappuram Finance investor presentations"
+      ],
+      "notes": "Explain RBI's 2026 auction and 7-day gold return rules clearly without giving borrowing advice.",
+      "pillar": "paise_ka_system",
+      "question": "How do gold loan NBFCs approve loans in minutes without checking your salary or CIBIL score?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Gold Loan Companies Bina Credit Score Ke Loan Kaise Deti Hain?",
+      "why_now": "RBI's unified gold loan rules took effect on April 1, 2026, introducing tiered LTVs up to 85% for loans under ₹2.5 lakh and a 7-day gold return mandate.",
+      "yt_query": "gold loan company kaise kamati hai",
+      "demand": 1,
+      "gap": 5,
+      "outlier": 4,
+      "median_views": 10221,
+      "top_video_views": 618833,
+      "top_video_age_months": 27,
+      "top_video_url": "https://youtu.be/9gavz0u7Vjw",
+      "strong_videos": 1,
+      "top_video": {
+        "title": "Gold Loan 2025 | Gold Loan Interest Rate",
+        "channel": "XY- Axis Education",
+        "views": 618833
+      },
+      "fit": 5,
+      "score": 73.0
+    },
+    {
+      "angle": "Because India generates over 70% of global cricket revenue through massive TV and digital ad eyeballs, the BCCI commands 38.5% of the ICC's annual surplus and sits on reserves exceeding ₹20,000 crore.",
+      "id": "T20",
+      "key_sources": [
+        "BCCI annual financial reports and AGM disclosures",
+        "ICC revenue distribution model (2024–2027 cycle)",
+        "Sports industry reports on ICC T20 World Cup 2026 broadcast values"
+      ],
+      "notes": "Keep strictly to public financial flows and media rights economics; avoid sports-politics commentary.",
+      "pillar": "big_events",
+      "question": "How did the BCCI build a ₹20,000+ crore war chest and end up funding most of world cricket?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "BCCI Duniya Ka Sabse Ameer Cricket Board Kaise Bana?",
+      "why_now": "After India won the 2026 T20 World Cup in Ahmedabad, the BCCI announced a record ₹131 crore reward for the squad alongside its 38.5% ICC surplus share.",
+      "yt_query": "bcci itna ameer kaise hai",
+      "demand": 2,
+      "gap": 5,
+      "outlier": 2,
+      "median_views": 75691,
+      "top_video_views": 4804267,
+      "top_video_age_months": 48,
+      "top_video_url": "https://youtu.be/s4Tt0tWnVco",
+      "strong_videos": 4,
+      "top_video": {
+        "title": "How BCCI Became Rich?",
+        "channel": "Nitish Rajput",
+        "views": 4804267
+      },
+      "fit": 4.8,
+      "score": 71.4
+    },
+    {
+      "angle": "Luxury wedding resorts in cities like Udaipur and Goa earn disproportionate annual revenue by bundling rooms, banquet minimums, and vendor commissions during roughly 45 auspicious \"saya\" dates a year.",
+      "id": "T24",
+      "key_sources": [
+        "IHCL (Taj) / EIH (Oberoi) / Chalet Hotels FY26 annual reports (RevPAR & banquet revenue)",
+        "HVS Anarock Indian Hospitality Industry Overview",
+        "CAIT wedding season economic estimates"
+      ],
+      "notes": "Focus specifically on hotel RevPAR, saya-date pricing, and F&B banquet economics rather than generic wedding spend figures.",
+      "pillar": "big_events",
+      "question": "Why do wedding hotels charge 3x–4x normal rates on auspicious dates, and how does that shape their whole year?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Saal Mein Sirf 45 Din Mein Wedding Hotels Poore Saal Ka Kamate?",
+      "why_now": "",
+      "yt_query": "destination wedding hotel business india",
+      "demand": 2,
+      "gap": 2,
+      "outlier": 5,
+      "median_views": 55013,
+      "top_video_views": 312672,
+      "top_video_age_months": 1,
+      "top_video_url": "https://youtu.be/nmYVeru8mUw",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "I Found A Wedding Destination Where Guests Get The Entire Resort!😱",
+        "channel": "Curly Tales ",
+        "views": 312672
+      },
+      "fit": 4.8,
+      "score": 71.4
+    },
+    {
+      "angle": "Non-cricket leagues like PKL and ISL struggle to match IPL's gate and ad yields, so they rely on centralized broadcast pools, cost-controlled salary caps, and team owners treating franchises as brand marketing vehicles.",
+      "id": "T25",
+      "key_sources": [
+        "Mashal Sports (PKL) / FSDL (ISL) financial filings",
+        "GroupM ESP India Sports Sponsorship Report",
+        "BARC regional sports viewership data"
+      ],
+      "notes": "Avoid predicting which specific league might fold; stick to reported P&L and sponsorship ratios.",
+      "pillar": "big_events",
+      "question": "Why can kabaddi and football leagues survive on Indian TV even when they can't match IPL's massive profits?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "IPL Ke Baad Kabaddi Aur Football Leagues Paisa Kaise Kamati?",
+      "why_now": "",
+      "yt_query": "pro kabaddi isl business model india",
+      "demand": 2,
+      "gap": 2,
+      "outlier": 5,
+      "median_views": 58575,
+      "top_video_views": 248550,
+      "top_video_age_months": 1,
+      "top_video_url": "https://youtu.be/Kpq7R7epdd4",
+      "strong_videos": 1,
+      "top_video": {
+        "title": "Indian Football's ₹275 Crore Collapse: The ISL Story",
+        "channel": "The Business of Indian Sport",
+        "views": 248550
+      },
+      "fit": 4.6,
+      "score": 69.8
+    },
+    {
+      "angle": "Paying Nvidia's 70%+ hardware margins eats into cloud profits, so Google, Amazon, and Meta design custom inference silicon (like TPUs) optimized for their own workloads to slash data-center power and chip costs.",
+      "id": "T29",
+      "key_sources": [
+        "Alphabet / Nvidia FY26 10-K filings and gross margin disclosures",
+        "US Senate Banking Committee testimony coverage on Nvidia (2026)",
+        "SemiAnalysis / Gartner AI accelerator market reports"
+      ],
+      "notes": "Keep to public financial filings and hardware economics; avoid stock valuation commentary on Nvidia or Alphabet.",
+      "pillar": "global_tech",
+      "question": "Why are Google, Meta, and Amazon spending billions to design their own AI chips instead of only buying from Nvidia?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 4,
+        "explainability": 4,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Google Aur Meta Apne Khud Ke AI Chips Kyun Bana Rahe Hain?",
+      "why_now": "In 2026, hyperscaler concentration risks and reports of major AI labs testing Google TPUs pressured Nvidia's near-monopoly alongside US Senate scrutiny.",
+      "yt_query": "google tpu vs nvidia gpu business model",
+      "demand": 1,
+      "gap": 4,
+      "outlier": 5,
+      "median_views": 29179,
+      "top_video_views": 2312854,
+      "top_video_age_months": 12,
+      "top_video_url": "https://youtu.be/RBmOgQi4Fr0",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "How Nvidia GPUs Compare To Google’s And Amazon’s AI Chips",
+        "channel": "CNBC",
+        "views": 2312854
+      },
+      "fit": 4.6,
+      "score": 69.8
+    },
+    {
+      "angle": "Cafes and SaaS tools deliberately place a poorly priced \"middle\" tier close to the expensive option so your brain compares the two and picks the higher-margin upgrade as a \"smart deal.\"",
+      "id": "T39",
+      "key_sources": [
+        "Behavioral economics literature (Dan Ariely / Kahneman & Tversky asymmetric dominance studies)",
+        "Tata Starbucks / Jubilant FoodWorks menu & combo pricing examples",
+        "SaaS pricing tier benchmarks"
+      ],
+      "notes": "Ensure examples of menus/tiers are framed as textbook behavioral pricing illustrations, not hidden-fraud claims.",
+      "pillar": "dimaag_ka_khel",
+      "question": "Why do cafes and streaming apps offer a middle plan that almost nobody wants to buy?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Cafe Mein Medium Coffee Bechna Sirf Ek Trick Hai? Decoy Effect",
+      "why_now": "",
+      "yt_query": "decoy pricing effect cafe business trick",
+      "demand": 2,
+      "gap": 3,
+      "outlier": 3,
+      "median_views": 94212,
+      "top_video_views": 94212,
+      "top_video_age_months": 11,
+      "top_video_url": "https://youtu.be/jhTDlUxWlgs",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "The \"Decoy Effect\": How Menus Trick You Into Spending More",
+        "channel": "Bob Invests",
+        "views": 94212
+      },
+      "fit": 4.8,
+      "score": 68.4
+    },
+    {
+      "angle": "Every 5% co-branded cashback is quietly subsidized by merchant discount fees, brand marketing budgets, annual card fees, and high-interest revolvers who miss due dates.",
+      "id": "T12",
+      "key_sources": [
+        "RBI credit card and merchant acquiring statistics",
+        "SBI Cards FY26 annual report and investor decks",
+        "NPCI RuPay credit card on UPI data"
+      ],
+      "notes": "Focus on the payment network money flow (issuer, acquirer, brand, network) rather than recommending specific cards.",
+      "pillar": "paise_ka_system",
+      "question": "Who actually funds the 5% cashbacks and free airport benefits on co-branded credit cards?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Credit Card Par 5% Cashback Ka Paisa Aakhir Kaun Deta Hai?",
+      "why_now": "",
+      "yt_query": "credit card cashback ka paisa kaun deta hai",
+      "demand": 1,
+      "gap": 4,
+      "outlier": 3,
+      "median_views": 17526,
+      "top_video_views": 38261,
+      "top_video_age_months": 20,
+      "top_video_url": "https://youtu.be/qsq9m4C72dY",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "flipkart axis bank credit card cashback not received | flipkart axis bank credit card cashback",
+        "channel": "IT Masti",
+        "views": 38261
+      },
+      "fit": 5,
+      "score": 67.0
+    },
+    {
+      "angle": "\"No-Cost EMI\" isn't interest-free lending—the brand or retailer pays the bank an upfront subvention discount in exchange for higher product prices and bigger cart sizes, plus GST applies on the interest component.",
+      "id": "T13",
+      "key_sources": [
+        "RBI guidelines on zero-percent EMI schemes and Key Fact Statements (KFS)",
+        "Major bank / NBFC consumer durable loan disclosures",
+        "CBIC GST rules on EMI interest charges"
+      ],
+      "notes": "Keep purely explanatory on how subvention math and GST work; avoid telling viewers which payment option to pick.",
+      "pillar": "paise_ka_system",
+      "question": "How does \"No-Cost EMI\" work if banks never lend money for free?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "No-Cost EMI Sach Mein Free Hoti Hai Ya Koi Aur Bharta Hai?",
+      "why_now": "",
+      "yt_query": "no cost emi kaise kaam karta hai",
+      "demand": 2,
+      "gap": 1,
+      "outlier": 4,
+      "median_views": 98205,
+      "top_video_views": 1041897,
+      "top_video_age_months": 2,
+      "top_video_url": "https://youtu.be/OCXmJvD1RUg",
+      "strong_videos": 5,
+      "top_video": {
+        "title": "No Cost EMI Trap @NitishRajput",
+        "channel": "Nitish Rajput Snippet",
+        "views": 1041897
+      },
+      "fit": 5,
+      "score": 67.0
+    },
+    {
+      "angle": "Mega-concerts rarely profit from ticket sales alone—platforms, promoters, and venues split convenience fees, dynamic ticket tiers, brand sponsorships, and F&B commissions while fighting for exclusive artist lock-ins.",
+      "id": "T19",
+      "key_sources": [
+        "Eternal (Zomato District) disclosures on Paytm Insider ₹2,048 Cr acquisition",
+        "Bigtree Entertainment (BookMyShow) financial filings",
+        "EY-FICCI live events & experiential economy report"
+      ],
+      "notes": "Mention ticketing queues and secondary resale issues factually without alleging wrongdoing by platforms.",
+      "pillar": "big_events",
+      "question": "How do concert promoters and ticketing apps actually make money from stadium music tours in India?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 4,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Coldplay Se Diljit Tak: India Mein Concerts Ka Business Model",
+      "why_now": "India's live entertainment sector turned into a fierce duopoly war in 2025–2026 between BookMyShow and Zomato's District app.",
+      "yt_query": "concert business model india bookmyshow district",
+      "demand": 1,
+      "gap": 4,
+      "outlier": 4,
+      "median_views": 5411,
+      "top_video_views": 348920,
+      "top_video_age_months": 18,
+      "top_video_url": "https://youtu.be/8Ssx232ZXa4",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "BookMyShow Founder: Reality of Concert, Coldplay, Artist, Business Model & India | FO358 Raj Shamani",
+        "channel": "Raj Shamani",
+        "views": 348920
+      },
+      "fit": 4.6,
+      "score": 66.8
+    },
+    {
+      "angle": "Quick commerce apps survive sub-10-minute delivery not on delivery fees, but on high-margin brand ads inside search results, private labels, and dense dark-store inventory turns.",
+      "id": "T01",
+      "key_sources": [
+        "Eternal (Zomato) FY26 annual report and shareholder letters",
+        "Swiggy FY26 annual report and investor presentations",
+        "Redseer / Bain India e-retail reports"
+      ],
+      "notes": "Avoid speculating on unpublished dark-store unit economics of private players like Zepto without cited investor disclosures.",
+      "pillar": "india_inc",
+      "question": "How do 10-minute delivery apps like Blinkit and Zepto actually make money when delivery is cheap or free?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 4,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Blinkit 10-Minute Delivery Mein Paisa Kaise Kamata Hai?",
+      "why_now": "Quick commerce expanded aggressively into electronics, beauty, and D2C categories in 2026 while shifting focus to EBITDA profitability.",
+      "yt_query": "blinkit business model kaise kamata hai",
+      "demand": 1,
+      "gap": 4,
+      "outlier": 3,
+      "median_views": 18343,
+      "top_video_views": 314893,
+      "top_video_age_months": 13,
+      "top_video_url": "https://youtu.be/XUx95UAH1_Q",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "Blinkit Dark Store Franchise🔥How to apply for blinkit franchise, Blinkit franchise business 2025",
+        "channel": "Kamao Aur Kamane Do",
+        "views": 314893
+      },
+      "fit": 4.8,
+      "score": 65.4
+    },
+    {
+      "angle": "Insurers don't rely only on underwriting profits—they invest pooled premiums (\"float\") in long-term bonds and equities while pricing deductibles, co-pays, and no-claim bonuses to manage payout ratios.",
+      "id": "T14",
+      "key_sources": [
+        "IRDAI Annual Report (incurred claim ratios and investment income)",
+        "Star Health / ICICI Lombard FY26 annual reports",
+        "General Insurance Council India data"
+      ],
+      "notes": "Use official IRDAI Incurred Claim Ratio (ICR) and Claim Settlement Ratio definitions accurately.",
+      "pillar": "paise_ka_system",
+      "question": "How do health and motor insurance companies stay profitable even when they pay out thousands of crores in claims?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Insurance Companies Claim Dene Ke Baad Bhi Profit Kaise Kamati?",
+      "why_now": "",
+      "yt_query": "insurance company profit kaise kamati hai",
+      "demand": 1,
+      "gap": 5,
+      "outlier": 2,
+      "median_views": 20092,
+      "top_video_views": 2622825,
+      "top_video_age_months": 50,
+      "top_video_url": "https://youtu.be/qtr6SE2jWlQ",
+      "strong_videos": 4,
+      "top_video": {
+        "title": "Health Insurance In India",
+        "channel": "Nitish Rajput",
+        "views": 2622825
+      },
+      "fit": 4.8,
+      "score": 65.4
+    },
+    {
+      "angle": "Multiplexes split nearly half of ticket sales with film distributors, so high-margin popcorn, beverages, and pre-movie ads generate most of their operating profit.",
+      "id": "T03",
+      "key_sources": [
+        "PVR INOX FY26 and Q2 FY27 investor presentations",
+        "PVR INOX annual report",
+        "FICCI-EY Media & Entertainment report"
+      ],
+      "notes": "Frame cinema snack pricing as real-estate and distributor-split economics rather than consumer outrage.",
+      "pillar": "india_inc",
+      "question": "Why does popcorn cost almost as much as a movie ticket at multiplexes like PVR INOX?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "PVR Ticket Se Zyada Popcorn Se Kaise Kamata Hai?",
+      "why_now": "PVR INOX hit record average ticket prices near ₹298 and record F&B spend per head above ₹150 in 2026.",
+      "yt_query": "pvr popcorn itna mehenga kyun hota hai",
+      "demand": 1,
+      "gap": 5,
+      "outlier": 1,
+      "median_views": 10,
+      "top_video_views": 27349,
+      "top_video_age_months": 40,
+      "top_video_url": "https://youtu.be/DkWhW0qmaN4",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Cinema Hall Me Popcorn Itnaa Jyadaa Mehnga Kyu hai? Movie Theatres Business Model",
+        "channel": "Kaushik STORIES",
+        "views": 27349
+      },
+      "fit": 5,
+      "score": 64.0
+    },
+    {
+      "angle": "Budget Android brands sell ₹12,000 phones at razor-thin hardware margins and make up the difference by charging app developers for pre-installed apps and running lock-screen ad networks like Glance.",
+      "id": "T36",
+      "key_sources": [
+        "Xiaomi Corporation annual report (Internet Services vs Smartphone gross margins)",
+        "Counterpoint Research / IDC India smartphone market share reports",
+        "InMobi (Glance) public revenue & lock-screen reach disclosures"
+      ],
+      "notes": "Use Xiaomi's own public margin split between hardware and Internet Services as the clean anchor.",
+      "pillar": "global_tech",
+      "question": "How do smartphone companies sell ₹12,000 feature-packed phones at near-cost and still make money?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "₹12,000 Ke Budget Phones Par Companies Profit Kaise Kamati Hain?",
+      "why_now": "",
+      "yt_query": "budget smartphone companies profit kaise kamati hai",
+      "demand": 1,
+      "gap": 5,
+      "outlier": 1,
+      "median_views": 18,
+      "top_video_views": 33,
+      "top_video_age_months": 52,
+      "top_video_url": "https://youtu.be/YPyIA3SD_ts",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Mobile Banane Wali Company Kaise Paisa Kamati hai | How Earns Smartphone Brand",
+        "channel": "Ankit Ankk",
+        "views": 33
+      },
+      "fit": 5,
+      "score": 64.0
+    },
+    {
+      "angle": "Corporate hospitals run on heavy fixed capex per bed and high consumables billing, using shorter patient stays (ALOS) and high-margin surgeries to cover expensive medical equipment and real estate.",
+      "id": "T07",
+      "key_sources": [
+        "Apollo Hospitals / Max Healthcare / Fortis FY26 annual reports",
+        "IRDAI health insurance claim statistics",
+        "NATHEALTH / PwC India healthcare reports"
+      ],
+      "notes": "Sensitive topic: stick strictly to public ARPOB, occupancy, and insurance billing data; avoid medical negligence allegations.",
+      "pillar": "india_inc",
+      "question": "How do private hospital chains price treatments, and why do hospital bills jump when you have insurance?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 4,
+        "safety": 4,
+        "visual": 4
+      },
+      "title_hinglish": "Private Hospitals Ka Bill Itna Zyada Kyun Aata Hai?",
+      "why_now": "",
+      "yt_query": "private hospital bill itna mehenga kyun",
+      "demand": 1,
+      "gap": 5,
+      "outlier": 2,
+      "median_views": 1765,
+      "top_video_views": 56022,
+      "top_video_age_months": 49,
+      "top_video_url": "https://youtu.be/Wf-10OJ1ykM",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Private Hospital लूटे तो कैसे करें उनकी शिकायत||हॉस्पिटल||MBBS ||Doctor|Hospital",
+        "channel": "Study with Dr.Abhishek",
+        "views": 56022
+      },
+      "fit": 4.6,
+      "score": 63.8
+    },
+    {
+      "angle": "Even as global lithium cell prices drop, Indian EVs carry high upfront costs due to imported cell dependence, GST/battery-pack thermal engineering, and higher insurance—pushing Tata and rivals toward Battery-as-a-Service (BaaS) pricing.",
+      "id": "T34",
+      "key_sources": [
+        "Vahan EV registration statistics (crossing 300,000 annual passenger EVs in 2026)",
+        "Tata Motors / Mahindra & Mahindra EV investor presentations",
+        "BloombergNEF lithium-ion battery pack price survey"
+      ],
+      "notes": "Explain BaaS (renting the battery per km) clearly so viewers see how upfront prices drop on paper.",
+      "pillar": "global_tech",
+      "question": "Why do electric cars in India still cost more upfront than petrol cars even though battery prices have fallen globally?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 5,
+        "evergreen": 4,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "EV Battery Sasti Hone Par Bhi Electric Cars Mehngi Kyun Hain?",
+      "why_now": "India crossed 300,000 annual passenger EV registrations in 2026 as Tata's BaaS, Mahindra's born-electric SUVs, and Maruti's e Vitara reshaped competition.",
+      "yt_query": "electric car itni mehengi kyun hai india",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 5,
+      "median_views": 2564,
+      "top_video_views": 20062,
+      "top_video_age_months": 0,
+      "top_video_url": "https://youtu.be/_-qd1bxnqf8",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Electric Cars सस्ती होंगी? 😱 2027 में EV की कीमतों में आएगी बड़ी गिरावट? |#evcars#evsales#evindia ",
+        "channel": "WheelGyaan ",
+        "views": 20062
+      },
+      "fit": 4.6,
+      "score": 63.8
+    },
+    {
+      "angle": "After crushing rivals with cheap 4G/5G data, Indian telcos earn profits by steadily raising ARPU, upselling home fiber and enterprise cloud, and monetizing captive content bundles.",
+      "id": "T08",
+      "key_sources": [
+        "TRAI Telecom Subscription and Performance Indicator reports",
+        "Bharti Airtel FY26 annual report",
+        "Reliance Jio Infocomm quarterly financial disclosures"
+      ],
+      "notes": "Avoid speculating on exact Jio IPO dates unless formally filed with SEBI.",
+      "pillar": "india_inc",
+      "question": "How do Jio and Airtel make billions in profit while offering some of the cheapest mobile data in the world?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Duniya Ka Sabse Sasta Data Dekar Jio-Airtel Kaise Kamate Hain?",
+      "why_now": "With Starlink awaiting final spectrum rules and 5G monetization maturing, telco ARPU and Jio IPO anticipation are top 2026 talking points.",
+      "yt_query": "jio airtel sasta data profit model",
+      "demand": 3,
+      "gap": 1,
+      "outlier": 1,
+      "median_views": 107018,
+      "top_video_views": 168263,
+      "top_video_age_months": 0,
+      "top_video_url": "https://youtu.be/0Hz0jx0yt-Y",
+      "strong_videos": 3,
+      "top_video": {
+        "title": "Unlimited 4G + 5G - Airtel vs Jio Which is Better ?",
+        "channel": "Technical Sagar",
+        "views": 168263
+      },
+      "fit": 4.8,
+      "score": 62.4
+    },
+    {
+      "angle": "Leading-edge 2nm AI fabs cost tens of billions and depend on decades of ecosystem depth, so India uses 50% fiscal subsidies to capture chip packaging (ATMP/OSAT) and 28nm mature nodes used in cars and appliances.",
+      "id": "T28",
+      "key_sources": [
+        "MeitY India Semiconductor Mission (ISM) project approvals & subsidy guidelines",
+        "Micron Technology Sanand ATMP launch disclosures (2026)",
+        "Tata Electronics Dholera & Jagiroad project announcements"
+      ],
+      "notes": "Clearly explain the difference between wafer fabrication (fab) and assembly/testing (OSAT/ATMP).",
+      "pillar": "global_tech",
+      "question": "Why are Micron and Tata building memory packaging and 28nm fabs in India instead of cutting-edge AI GPUs?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 4,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Tata Aur Micron India Mein AI Chips Kyun Nahi Bana Rahe?",
+      "why_now": "In 2026, Micron began commercial production at its Sanand ATMP plant while Tata advanced its ₹91,526 crore 28nm Dholera fab with PSMC.",
+      "yt_query": "india semiconductor mission tata micron",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 4,
+      "median_views": 2699,
+      "top_video_views": 281275,
+      "top_video_age_months": 2,
+      "top_video_url": "https://youtu.be/DRcCIUueQ78",
+      "strong_videos": 1,
+      "top_video": {
+        "title": "Tata's Lose big Semiconductor Project to L&T?",
+        "channel": "Groww Edge",
+        "views": 281275
+      },
+      "fit": 4.8,
+      "score": 62.4
+    },
+    {
+      "angle": "Gyms sell 2x to 3x more annual memberships than their floor can actually hold, relying on the statistical certainty that New Year resolution sign-ups stop showing up by March—turning unused memberships into pure margin.",
+      "id": "T44",
+      "key_sources": [
+        "Cult.fit / Talwalkars historical fitness industry unit economics disclosures",
+        "Deloitte / IHRSA global & Indian fitness market utilization benchmarks",
+        "Consumer psychology research on \"paying not to go to the gym\" (DellaVigna & Malmendier)"
+      ],
+      "notes": "Purely unit-economics and behavioral economics explainer; avoid criticizing any single gym brand.",
+      "pillar": "dimaag_ka_khel",
+      "question": "How can gyms offer cheap annual memberships with trainers and AC when rent is so expensive?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Saste Annual Gym Memberships Ka Asli Business Model Kya Hai?",
+      "why_now": "",
+      "yt_query": "gym membership business model kaise kamata hai",
+      "demand": 1,
+      "gap": 1,
+      "outlier": 5,
+      "median_views": 19349,
+      "top_video_views": 598752,
+      "top_video_age_months": 2,
+      "top_video_url": "https://youtu.be/hnq7t3doOv8",
+      "strong_videos": 4,
+      "top_video": {
+        "title": "GYM मालिक हर महीने लाखों कैसे कमाता है? The Economics of Gym —",
+        "channel": "Money Code",
+        "views": 598752
+      },
+      "fit": 4.8,
+      "score": 62.4
+    },
+    {
+      "angle": "Apps show an artificially low base price upfront and layer handling fees, pre-ticked add-ons, and hidden GST only at the final payment screen because buyers rarely abandon a nearly finished checkout—a practice India's CCPA is actively penalizing.",
+      "id": "T37",
+      "key_sources": [
+        "CCPA Guidelines for Prevention and Regulation of Dark Patterns (2023) & 2025–2026 enforcement orders",
+        "PIB releases on CCPA self-audit declarations by e-commerce platforms",
+        "Consumer Protection Act, 2019 (Section 2(28) and Section 2(47))"
+      ],
+      "notes": "Cite only published CCPA orders and official guidelines; avoid making unverified accusations against apps not named in public orders.",
+      "pillar": "dimaag_ka_khel",
+      "question": "Why does your shopping cart total jump at the final checkout screen, and how do \"dark patterns\" trick buyers?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 4,
+        "visual": 5
+      },
+      "title_hinglish": "Checkout Par Bill Achanak Kyun Badh Jata Hai? Dark Patterns",
+      "why_now": "In 2025–2026, India's CCPA penalized major quick-commerce and e-retail platforms for drip pricing and enforced dark-pattern self-audits across 26+ platforms.",
+      "yt_query": "dark patterns checkout extra fees india",
+      "demand": 1,
+      "gap": 4,
+      "outlier": 1,
+      "median_views": 164,
+      "top_video_views": 103543,
+      "top_video_age_months": 18,
+      "top_video_url": "https://youtu.be/Rehl7KAmjT4",
+      "strong_videos": 1,
+      "top_video": {
+        "title": "Dark Patterns: The Digital Lies You Click On Every Day | Vantage with Palki Sharma | N18G",
+        "channel": "Firstpost",
+        "views": 103543
+      },
+      "fit": 5,
+      "score": 61.0
+    },
+    {
+      "angle": "Apps offer ₹1 or free 30-day trials tied to UPI Autopay mandates because inertia and awkward cancellation flows keep a large share of users paying ₹199–₹499 every month long after they stop opening the app.",
+      "id": "T42",
+      "key_sources": [
+        "NPCI UPI Autopay mandate volume statistics",
+        "RBI recurring e-mandate framework and notification rules",
+        "CCPA guidelines prohibiting Subscription Traps under Dark Patterns rules"
+      ],
+      "notes": "Mention RBI's pre-debit SMS alert rules and CCPA's crackdown on hidden cancellation flows accurately.",
+      "pillar": "dimaag_ka_khel",
+      "question": "How do ₹1 trials and UPI Autopay subscriptions turn casual downloads into steady recurring revenue for apps?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Free Trial Aur ₹199 Auto-Pay Se Apps Billions Kaise Kamati Hain?",
+      "why_now": "CCPA enforcement in 2025–2026 forced apps to replace fear-based renewal nudges and hidden cancel buttons with clear opt-out flows.",
+      "yt_query": "subscription trap auto pay business model",
+      "demand": 1,
+      "gap": 3,
+      "outlier": 2,
+      "median_views": 205,
+      "top_video_views": 3840780,
+      "top_video_age_months": 10,
+      "top_video_url": "https://youtu.be/8AKn-zJMIwY",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "Why Owning Nothing Is So Expensive",
+        "channel": "Business Insider",
+        "views": 3840780
+      },
+      "fit": 5,
+      "score": 61.0
+    },
+    {
+      "angle": "Pilgrimage destinations generate year-round revenue through tiered darshan logistics, helicopter charters, dedicated rail circuits, and organized hotel chains transforming informal temple towns into scaled hospitality hubs.",
+      "id": "T22",
+      "key_sources": [
+        "Ministry of Tourism India domestic tourism statistics",
+        "IRCTC religious circuit & Bharat Gaurav train disclosures",
+        "Indian Hotels Company (IHCL) / Lemon Tree Tier-2/3 spiritual city expansion reports"
+      ],
+      "notes": "Keep tone respectful and focused strictly on transport, hospitality, and infrastructure economics.",
+      "pillar": "big_events",
+      "question": "How has spiritual and pilgrimage travel transformed into one of India's fastest-growing tourism businesses?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "India Mein Religious Tourism Itna Bada Business Kaise Bana?",
+      "why_now": "",
+      "yt_query": "religious tourism economy india",
+      "demand": 1,
+      "gap": 3,
+      "outlier": 2,
+      "median_views": 2804,
+      "top_video_views": 372710,
+      "top_video_age_months": 10,
+      "top_video_url": "https://youtu.be/QRZXOkUAuUs",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "Beyond Beaches and Temples: The New Map of Indian Tourism | Vantage with Palki Sharma | N18L",
+        "channel": "Firstpost",
+        "views": 372710
+      },
+      "fit": 4.6,
+      "score": 57.8
+    },
+    {
+      "angle": "With Disney Star and Viacom18 merged into JioStar, a single media giant controls both TV and streaming for major cricket rights, shifting how ad slots, subscriptions, and future BCCI bids get priced.",
+      "id": "T21",
+      "key_sources": [
+        "Reliance Industries / JioStar JV filings and CCI merger order",
+        "BCCI IPL and bilateral media rights auction records",
+        "TRAI / BARC television & digital viewership data"
+      ],
+      "notes": "Focus objectively on the economics of broadcaster consolidation and ad-yield vs rights cost rather than speculation on future bids.",
+      "pillar": "big_events",
+      "question": "How does having one mega-broadcaster (JioStar) change the money behind live cricket in India?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 4,
+        "evergreen": 4,
+        "explainability": 5,
+        "safety": 4,
+        "visual": 5
+      },
+      "title_hinglish": "JioHotstar Merger Ke Baad Live Cricket Ka Paisa Kaise Badla?",
+      "why_now": "JioStar now holds both TV and digital rights ahead of talks around expanding future IPL seasons toward 94 matches and preparing for the 2028–32 rights cycle.",
+      "yt_query": "jiostar ipl media rights business model",
+      "demand": 1,
+      "gap": 4,
+      "outlier": 1,
+      "median_views": 1888,
+      "top_video_views": 40150,
+      "top_video_age_months": 20,
+      "top_video_url": "https://youtu.be/ikE7q0Dp5Q0",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "How Jio Hotstar Deal Disrupted India’s ₹42,000 Crore Streaming Industry | Business Case Study",
+        "channel": "GrowthX",
+        "views": 40150
+      },
+      "fit": 4.4,
+      "score": 56.2
+    },
+    {
+      "angle": "Even after winning licenses and passing security audits, satellite broadband in India is stalled over whether spectrum should be administratively priced or auctioned—a battle pitting Starlink against domestic telcos.",
+      "id": "T31",
+      "key_sources": [
+        "TRAI recommendations on satellite spectrum assignment and pricing",
+        "DoT Unified License & IN-SPACe authorization disclosures for Starlink / OneWeb / JioSat",
+        "Telecommunications Act provisions on administrative spectrum allocation"
+      ],
+      "notes": "Present both the administrative-assignment global norm and domestic telcos' level-playing-field argument neutrally.",
+      "pillar": "global_tech",
+      "question": "Why hasn't Starlink launched commercially in India despite holding licenses and finishing security audits?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 3,
+        "explainability": 4,
+        "safety": 4,
+        "visual": 5
+      },
+      "title_hinglish": "License Milne Ke Baad Bhi Starlink India Mein Shuru Kyun Nahi?",
+      "why_now": "By 2026, Starlink held DoT's Unified License, IN-SPACe approval, and completed security audits, yet awaited final commercial spectrum allocation and pricing rules.",
+      "yt_query": "starlink india launch kyun ruka hai",
+      "demand": 2,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 40600,
+      "top_video_views": 350194,
+      "top_video_age_months": 2,
+      "top_video_url": "https://youtu.be/Um6yApXgEJ0",
+      "strong_videos": 2,
+      "top_video": {
+        "title": "Elon Musk Starlink In India : एलन मस्क को भारत का करारा जवाब ! | Starlink Internet | Jio | Airtel",
+        "channel": "IndiaTV",
+        "views": 350194
+      },
+      "fit": 4.4,
+      "score": 56.2
+    },
+    {
+      "angle": "Trent's Zudio spends virtually nothing on advertising, sources high-volume basics on tight margins, and turns inventory rapidly across curated fast-fashion drops to out-earn premium brands per square foot.",
+      "id": "T05",
+      "key_sources": [
+        "Trent Limited FY26 annual report and investor presentations",
+        "Retailers Association of India (RAI) apparel reports",
+        "CRISIL value-fashion industry studies"
+      ],
+      "notes": "Compare business models using public financials only; avoid unverified claims on factory labor practices.",
+      "pillar": "india_inc",
+      "question": "How does Zudio sell trendy clothes under ₹999 without big ads and still beat global fast-fashion giants?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Zudio Bina Ads Ke Zara Aur H&M Ko Kaise Hara Raha Hai?",
+      "why_now": "",
+      "yt_query": "zudio itna sasta kaise bechta hai",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 185,
+      "top_video_views": 535,
+      "top_video_age_months": 0,
+      "top_video_url": "https://youtu.be/O4gi9T-WiWU",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Zudio Itna Sasta Kaise Bechta Hai? Zara & H&M Ko Harane Wali Kahani | Business Case Study",
+        "channel": "The Curious Mic",
+        "views": 535
+      },
+      "fit": 5,
+      "score": 55.0
+    },
+    {
+      "angle": "In India's price-point-driven FMCG market, shoppers resist a ₹12 biscuit pack far more than a 15% drop in grams, so brands protect the magical ₹5 and ₹10 price tags by quietly shrinking weight (shrinkflation).",
+      "id": "T38",
+      "key_sources": [
+        "Britannia / ITC / HUL / Nestlé India annual reports & volume vs value growth disclosures",
+        "Legal Metrology (Packaged Commodities) Rules, India",
+        "Kantar Worldpanel India FMCG LUP (Low Unit Pack) studies"
+      ],
+      "notes": "Explain \"Low Unit Pack (LUP)\" economics neutrally as an industry response to commodity inflation.",
+      "pillar": "dimaag_ka_khel",
+      "question": "How does a ₹10 biscuit or chips packet stay ₹10 for decades even when food inflation rises?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Mehngai Badhne Par Bhi ₹10 Ka Biscuit ₹10 Ka Hi Kyun Milta Hai?",
+      "why_now": "",
+      "yt_query": "10 rupees packet shrinkflation business india",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 21,
+      "top_video_views": 271,
+      "top_video_age_months": 0,
+      "top_video_url": "https://youtu.be/LKu_WLrJ6gY",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "₹5 और ₹10 के छोटे पैकेट से कैसे होता है करोड़ों का मुनाफा? | FMCG Business Model 💸",
+        "channel": "Ash Finance ",
+        "views": 271
+      },
+      "fit": 5,
+      "score": 55.0
+    },
+    {
+      "angle": "High \"crossed-out\" MRPs act as psychological anchors that make a normal selling price feel like a steal—prompting Indian regulators to require showing the lowest price from the past 30 days on discounted listings.",
+      "id": "T41",
+      "key_sources": [
+        "Consumer Protection (E-Commerce) (Amendment) Rules on 30-day \"prior price\" disclosure",
+        "CCPA misleading discount and price-anchoring advisories",
+        "Behavioral pricing research on reference price anchoring"
+      ],
+      "notes": "Use the official 30-day prior-price legal requirement as the factual spine rather than calling out individual brands without CCPA orders.",
+      "pillar": "dimaag_ka_khel",
+      "question": "Are \"70% off\" mega-sale discounts actually cheaper, or is the crossed-out price doing all the psychological work?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Online Sales Mein 70% Discount Sach Mein Sasta Hota Hai Kya?",
+      "why_now": "Under India's Consumer Protection (E-Commerce) Amendment Rules, platforms must display the lowest \"prior price\" of the preceding 30 days alongside discounts.",
+      "yt_query": "online sale fake discount anchoring psychology",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 11,
+      "top_video_views": 67,
+      "top_video_age_months": 0,
+      "top_video_url": "https://youtu.be/28CNElUbcnA",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Is That Sale Real? The Psychology of Fake Discounts",
+        "channel": "Renee | Tech & Psychology",
+        "views": 67
+      },
+      "fit": 5,
+      "score": 55.0
+    },
+    {
+      "angle": "Google pays Apple tens of billions annually to remain the default search bar on Safari—giving Apple pure high-margin profit while locking competitors out of mobile search distribution.",
+      "id": "T33",
+      "key_sources": [
+        "US DOJ v. Google antitrust trial exhibits and remedy rulings",
+        "European Commission Digital Markets Act (DMA) compliance filings",
+        "Apple Inc. and Alphabet Inc. SEC filings"
+      ],
+      "notes": "Frame strictly around published court rulings and regulatory remedies without legal speculation.",
+      "pillar": "global_tech",
+      "question": "Why does Google pay Apple billions of dollars every year just to be Safari's default search engine?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 4,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 4
+      },
+      "title_hinglish": "Google Har Saal Apple Ko Billions Kyun Deta Hai? Antitrust Khel",
+      "why_now": "In 2026, US and EU antitrust remedies actively targeted exclusive search defaults while Apple leaned on external AI model partnerships across its devices.",
+      "yt_query": "google apple deal billions antitrust",
+      "demand": 1,
+      "gap": 3,
+      "outlier": 1,
+      "median_views": 18,
+      "top_video_views": 25,
+      "top_video_age_months": 11,
+      "top_video_url": "https://youtu.be/mwrsPsgAwT4",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Apple's Hidden $9.5B Problem: Google Antitrust Exposed",
+        "channel": " Patent Wars",
+        "views": 25
+      },
+      "fit": 4.6,
+      "score": 54.8
+    },
+    {
+      "angle": "While retail P2P and small-merchant UPI stay free, banks, NPCI, and payment apps fund the infrastructure through large-merchant MDR, government subsidies, credit lines on UPI, and Soundbox subscriptions.",
+      "id": "T10",
+      "key_sources": [
+        "NPCI UPI monthly transaction statistics and circulars",
+        "RBI Payments Vision and UPI credit line guidelines",
+        "Ministry of Finance / PIB digital payment subsidy data"
+      ],
+      "notes": "Clearly distinguish between zero-fee consumer P2P/small-merchant payments and the 2026 P2M MDR rules on large merchants.",
+      "pillar": "paise_ka_system",
+      "question": "If UPI is free for everyday users, who actually pays for the servers, fraud checks, and banking rails?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 5,
+        "evergreen": 4,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "UPI Free Hai Toh Server Aur Security Ka Kharch Kaun Bharta Hai?",
+      "why_now": "RBI and NPCI's 2026 framework introduced up to 0.4% MDR on large merchant transactions above ₹2,000 while keeping small merchants and P2P free.",
+      "yt_query": "upi free hai toh kharch kaun bharta hai",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 145,
+      "top_video_views": 238713,
+      "top_video_age_months": 4,
+      "top_video_url": "https://youtu.be/aajfaN7o0ss",
+      "strong_videos": 1,
+      "top_video": {
+        "title": "UPI Payment Charges पर सरकार का जवाब आया,क्या Paytm, PhonePe, Google Pay पर फर्क पड़ेगा?Kharcha Pani",
+        "channel": "The Lallantop",
+        "views": 238713
+      },
+      "fit": 4.8,
+      "score": 53.4
+    },
+    {
+      "angle": "Shoppers feel disproportionate pain paying ₹50 for delivery, so platforms set free-shipping thresholds just above the average basket size—nudging users to add ₹250–₹300 of high-margin impulse items to \"save\" ₹50.",
+      "id": "T40",
+      "key_sources": [
+        "Zomato / Swiggy / Amazon / Flipkart Average Order Value (AOV) disclosures",
+        "Journal of Retailing / behavioral economics studies on shipping thresholds",
+        "Redseer Indian e-commerce basket size reports"
+      ],
+      "notes": "Clean, relatable visual math showing how platform contribution margin jumps with higher AOV.",
+      "pillar": "dimaag_ka_khel",
+      "question": "Why do shoppers willingly spend ₹300 extra on items they didn't want just to avoid paying a ₹50 delivery fee?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "₹50 Delivery Bachane Ke Chakkar Mein ₹300 Extra Kyun Kharch?",
+      "why_now": "",
+      "yt_query": "free delivery threshold psychology business",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 7,
+      "top_video_views": 12,
+      "top_video_age_months": 4,
+      "top_video_url": "https://youtu.be/6rubERAqs-8",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "The Economics of Free Shipping | The Hidden Cost Behind “Free” Delivery | CS Solution",
+        "channel": "CS Solution",
+        "views": 12
+      },
+      "fit": 4.8,
+      "score": 53.4
+    },
+    {
+      "angle": "Airport food courts aren't gouging out of randomness—kiosks bid sky-high minimum guaranteed rents to airport operators and must recover steep security, logistics, and 24/7 staffing costs from a captive crowd with nowhere else to go.",
+      "id": "T43",
+      "key_sources": [
+        "GMR Airports / Adani Airport Holdings non-aeronautical revenue disclosures",
+        "AAI (Airports Authority of India) F&B concession tender terms & minimum guarantee models",
+        "Travel Food Services / Devyani International airport F&B filings"
+      ],
+      "notes": "Explain dual-MRP / special packaging rules under Legal Metrology accurately so viewers understand why printed MRPs can differ.",
+      "pillar": "dimaag_ka_khel",
+      "question": "Why does a bottle of water or a samosa cost 4x–5x more inside an airport terminal than outside the gate?",
+      "scores": {
+        "curiosity": 5,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Airport Par ₹20 Ki Bottle ₹100 Mein Kyun Milti Hai? Rent Math",
+      "why_now": "",
+      "yt_query": "airport par khana itna mehenga kyun hota hai",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 7,
+      "top_video_views": 233,
+      "top_video_age_months": 1,
+      "top_video_url": "https://youtu.be/eAOvYWl_Mlw",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Airport पर खाना इतना महंगा क्यों होता है? असली Economics Of Airport Canteens l Money Eco ",
+        "channel": "Money Eco",
+        "views": 233
+      },
+      "fit": 4.8,
+      "score": 53.4
+    },
+    {
+      "angle": "Brands build months of working-capital inventory, bundle bank instant-discount subsidies, and sell extended EMIs so consumers compress 30–40% of annual big-ticket purchases into a 10-day festive window.",
+      "id": "T23",
+      "key_sources": [
+        "Redseer / Datum Intelligence festive e-commerce reports",
+        "CAIT (Confederation of All India Traders) festive sales estimates",
+        "RBI retail credit growth and consumer durable data"
+      ],
+      "notes": "Use reputable trade and analyst estimates clearly labeled as estimates.",
+      "pillar": "big_events",
+      "question": "How do retailers, banks, and factories prepare months in advance for India's 10-day Diwali shopping spike?",
+      "scores": {
+        "curiosity": 4,
+        "data_availability": 4,
+        "evergreen": 5,
+        "explainability": 5,
+        "safety": 5,
+        "visual": 5
+      },
+      "title_hinglish": "Diwali Ke 10 Din Mein India Itni Shopping Kaise Kar Leta Hai?",
+      "why_now": "",
+      "yt_query": "diwali shopping business model india",
+      "demand": 1,
+      "gap": 2,
+      "outlier": 1,
+      "median_views": 229,
+      "top_video_views": 21227,
+      "top_video_age_months": 1,
+      "top_video_url": "https://youtu.be/0QW7msY3mdw",
+      "strong_videos": 0,
+      "top_video": {
+        "title": "Record-Breaking Diwali Shopping: India's Festive Business Crosses ₹7 Lakh Crore",
+        "channel": "Hindustan Tak",
+        "views": 21227
+      },
+      "fit": 4.6,
+      "score": 51.8
+    }
+  ]
+}

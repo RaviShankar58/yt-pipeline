@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Tinku & Pinku: prompts for the Gemini app</title>
+<style>
+body{font-family:-apple-system,system-ui,sans-serif;background:#f5f1e8;color:#14213D;max-width:1100px;margin:0 auto;padding:28px}
+h1{margin:0 0 6px} h2{border-bottom:3px solid #FCA311;padding-bottom:6px;margin-top:40px}
+.ref{display:flex;gap:24px;align-items:flex-start} .ref img{width:420px;border-radius:12px;background:#fff}
+ol li{margin:6px 0} code{background:#fff;padding:1px 6px;border-radius:5px}
+.card{background:#fff;border-radius:12px;padding:12px 14px;margin:10px 0;border-left:6px solid #ddd}
+.card.star{border-left-color:#FCA311}
+.head{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap} .n{color:#888;font-size:13px;width:22px}
+.t{color:#555;font-size:14px} .done{margin-left:auto;font-size:14px;color:#2A9D8F}
+textarea{width:100%;box-sizing:border-box;margin-top:8px;font:13px/1.4 ui-monospace,Menlo,monospace;border:1px solid #ddd;border-radius:8px;padding:8px;resize:vertical}
+button{margin-top:6px;background:#14213D;color:#fff;border:0;border-radius:8px;padding:7px 14px;cursor:pointer}
+button.ok{background:#2A9D8F}
+.note{background:#fff8e6;border:1px solid #FCA311;border-radius:10px;padding:10px 14px}
+.filter{margin:10px 0}
+body.only-star .card:not(.star){display:none}
+</style></head><body>
+<h1>Tinku &amp; Pinku: make the characters in the Gemini app</h1>
+<p>44 images in all (27 marked ⭐ are enough for the first Short with characters). Google AI Pro allows about 100 images a day in the Gemini app.</p>
+
+<div class="ref"><img src="explore/round3/duo.png" alt="duo reference">
+<div>
+<b>Reference picture:</b> <code>assets/characters/explore/round3/duo.png</code><br>(Tinku left, Pinku right)
+<ol>
+<li>Open <b>gemini.google.com</b> on your Google AI Pro account. Pick the image tool / <b>Nano Banana Pro</b> model if the menu offers it.</li>
+<li><b>New chat for Tinku.</b> Attach <code>duo.png</code>, paste prompt 1 (the sheet). Then paste the next prompts <b>one at a time in the same chat</b>, so Gemini keeps him consistent.</li>
+<li>Every "mouth open" / "eyes closed" prompt edits the picture made just before it, so keep the order.</li>
+<li>Download each image (full size) into <code>assets/characters/incoming/tinku/</code>. Renaming to the name shown is nice but <b>optional</b>: if you don't rename, I'll sort them by looking at each one (keep the order you made them).</li>
+<li><b>New chat for Pinku</b>, attach <code>duo.png</code> again, same steps, save into <code>assets/characters/incoming/pinku/</code>.</li>
+<li>If a result looks off (different face, wrong clothes, extra person, text), just ask Gemini to redo it, or skip it and I'll list it for a redo.</li>
+<li>Tell me "done". I'll remove the backgrounds, line them up to the same size, check every pose against the sheet and show you a contact sheet.</li>
+</ol>
+</div></div>
+<p class="note">The small Gemini mark in a corner of each picture is fine: it disappears when the background is removed. The pictures are clearly cartoons, so no AI label is needed on YouTube.</p>
+
+<div class="filter"><label><input type="checkbox" onchange="document.body.classList.toggle('only-star', this.checked)"> Show only ⭐ (first set)</label></div>
+
+<h2>Tinku (asker, teal t-shirt): 19 images, save to <code>incoming/tinku/</code></h2>
+
+<div class="card star">
+  <div class="head"><span class="n">1</span> <b>⭐ 00_sheet.png</b>
+    <span class="t">Character sheet (do this first, in a NEW chat, with duo.png attached)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Use the attached picture as the reference. Make a character reference sheet of ONLY the LEFT man. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Show him 3 times side by side, waist-up: front view, three-quarter view, side view. Neutral friendly expression, phone in one hand. Keep his face, hair, body shape, skin tone, clothes and the art style EXACTLY as in the reference. Art style exactly like the reference: stylised 3D animated-film look, soft clay-like materials, rounded shapes, big expressive eyes, soft studio lighting. Clearly a cartoon, never realistic. Plain flat light-grey background, no text. Wide 16:9.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">2</span> <b>⭐ t01_phone_worried.png</b>
+    <span class="t">Pose: looking down at the phone in his hand, worried, eyebrows raised, as if he just read bad news</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: looking down at the phone in his hand, worried, eyebrows raised, as if he just read bad news. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">3</span> <b>⭐ t01_phone_worried_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">4</span> <b>t02_asking.png</b>
+    <span class="t">Pose: asking a question: one hand raised palm up, head tilted, puzzled look</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: asking a question: one hand raised palm up, head tilted, puzzled look. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">5</span> <b>t02_asking_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">6</span> <b>⭐ t03_confused.png</b>
+    <span class="t">Pose: confused, scratching his head with one hand, phone in the other hand (like the reference picture)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: confused, scratching his head with one hand, phone in the other hand (like the reference picture). Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">7</span> <b>⭐ t03_confused_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">8</span> <b>⭐ t04_shocked.png</b>
+    <span class="t">Pose: shocked: eyes wide, mouth open, both hands up near his face</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: shocked: eyes wide, mouth open, both hands up near his face. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">9</span> <b>t05_worried.png</b>
+    <span class="t">Pose: worried: biting his lip, both hands clasped in front of his chest</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: worried: biting his lip, both hands clasped in front of his chest. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">10</span> <b>t06_sad.png</b>
+    <span class="t">Pose: sad: holding an empty open wallet, shoulders down</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: sad: holding an empty open wallet, shoulders down. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">11</span> <b>t07_thinking.png</b>
+    <span class="t">Pose: thinking: hand on chin, eyes looking up</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: thinking: hand on chin, eyes looking up. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">12</span> <b>t08_mind_blown.png</b>
+    <span class="t">Pose: amazed, &#x27;mind blown&#x27;: both hands at his temples, big eyes, open smile</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: amazed, &#x27;mind blown&#x27;: both hands at his temples, big eyes, open smile. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">13</span> <b>t09_relieved.png</b>
+    <span class="t">Pose: relieved: one hand on his chest, breathing out, small smile</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: relieved: one hand on his chest, breathing out, small smile. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">14</span> <b>⭐ t10_nodding.png</b>
+    <span class="t">Pose: understood: happy nod, warm smile, bright eyes, as if saying &#x27;haan, samajh gaya&#x27;</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: understood: happy nod, warm smile, bright eyes, as if saying &#x27;haan, samajh gaya&#x27;. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">15</span> <b>⭐ t10_nodding_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">16</span> <b>⭐ t11_thumbs_up.png</b>
+    <span class="t">Pose: big smile, one thumbs up</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: big smile, one thumbs up. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">17</span> <b>⭐ t12_listening.png</b>
+    <span class="t">Pose: listening calmly: neutral attentive face, arms relaxed, phone in one hand, looking towards the right</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: listening calmly: neutral attentive face, arms relaxed, phone in one hand, looking towards the right. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">18</span> <b>⭐ t12_listening_blink.png</b>
+    <span class="t">Same picture, eyes closed (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the eyes: fully closed, a natural blink.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">19</span> <b>⭐ t13_point_up.png</b>
+    <span class="t">Pose: excited, pointing up with his index finger at something above his head, big smile</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Tinku): exactly the same face, hair, body, skin tone, clothes and art style. Tinku: Indian man about 25, round friendly face, slightly chubby, messy black hair, big brown eyes, clean-shaven, plain teal t-shirt (no logo), smartphone in one hand. Pose: excited, pointing up with his index finger at something above his head, big smile. Waist-up (cut at the waist), body turned slightly towards the RIGHT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<h2>Pinku (explainer, marigold hoodie): 25 images, save to <code>incoming/pinku/</code></h2>
+
+<div class="card star">
+  <div class="head"><span class="n">1</span> <b>⭐ 00_sheet.png</b>
+    <span class="t">Character sheet (do this first, in a NEW chat, with duo.png attached)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Use the attached picture as the reference. Make a character reference sheet of ONLY the RIGHT man. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Show him 3 times side by side, waist-up: front view, three-quarter view, side view. Neutral friendly expression. Keep his face, hair, body shape, skin tone, clothes and the art style EXACTLY as in the reference. Art style exactly like the reference: stylised 3D animated-film look, soft clay-like materials, rounded shapes, big expressive eyes, soft studio lighting. Clearly a cartoon, never realistic. Plain flat light-grey background, no text. Wide 16:9.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">2</span> <b>⭐ p01_explaining.png</b>
+    <span class="t">Pose: explaining calmly: friendly smile, one open palm held out in front</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: explaining calmly: friendly smile, one open palm held out in front. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">3</span> <b>⭐ p01_explaining_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">4</span> <b>⭐ p01_explaining_blink.png</b>
+    <span class="t">Same picture, eyes closed (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the eyes: fully closed, a natural blink.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">5</span> <b>⭐ p02_point_up.png</b>
+    <span class="t">Pose: pointing up with his index finger at something above his head (a chart), looking up at it</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: pointing up with his index finger at something above his head (a chart), looking up at it. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">6</span> <b>⭐ p02_point_up_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">7</span> <b>p03_point_left.png</b>
+    <span class="t">Pose: pointing towards the LEFT side of the picture with an open hand, as if introducing his friend</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: pointing towards the LEFT side of the picture with an open hand, as if introducing his friend. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">8</span> <b>p03_point_left_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">9</span> <b>p04_presenting.png</b>
+    <span class="t">Pose: presenting: one palm held out to the side and up, as if showing a chart</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: presenting: one palm held out to the side and up, as if showing a chart. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">10</span> <b>p04_presenting_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">11</span> <b>⭐ p05_calculating.png</b>
+    <span class="t">Pose: holding a small calculator and tapping it, looking at it</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: holding a small calculator and tapping it, looking at it. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">12</span> <b>⭐ p05_calculating_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">13</span> <b>p06_thinking.png</b>
+    <span class="t">Pose: thinking: hand on chin, eyes looking up</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: thinking: hand on chin, eyes looking up. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">14</span> <b>p07_idea.png</b>
+    <span class="t">Pose: idea: index finger raised, eyebrows up, &#x27;aha!&#x27; face</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: idea: index finger raised, eyebrows up, &#x27;aha!&#x27; face. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">15</span> <b>p07_idea_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">16</span> <b>⭐ p08_asking.png</b>
+    <span class="t">Pose: asking his friend &#x27;samjha?&#x27;: eyebrows raised, slight smile, one hand gesturing towards the LEFT</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: asking his friend &#x27;samjha?&#x27;: eyebrows raised, slight smile, one hand gesturing towards the LEFT. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">17</span> <b>⭐ p08_asking_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">18</span> <b>⭐ p09_waiting.png</b>
+    <span class="t">Pose: listening patiently: arms loosely crossed, calm smile, looking towards the left</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: listening patiently: arms loosely crossed, calm smile, looking towards the left. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">19</span> <b>⭐ p09_waiting_blink.png</b>
+    <span class="t">Same picture, eyes closed (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the eyes: fully closed, a natural blink.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">20</span> <b>p10_laughing.png</b>
+    <span class="t">Pose: laughing, eyes squinting, one hand on his stomach</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: laughing, eyes squinting, one hand on his stomach. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">21</span> <b>p11_shrug.png</b>
+    <span class="t">Pose: shrugging, both palms up, &#x27;kya karein&#x27; face</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: shrugging, both palms up, &#x27;kya karein&#x27; face. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">22</span> <b>⭐ p12_thumbs_up.png</b>
+    <span class="t">Pose: confident smile, one thumbs up</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: confident smile, one thumbs up. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card">
+  <div class="head"><span class="n">23</span> <b>p13_surprised.png</b>
+    <span class="t">Pose: surprised: eyebrows up, mouth slightly open, hands slightly raised</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: surprised: eyebrows up, mouth slightly open, hands slightly raised. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">24</span> <b>⭐ p14_serious.png</b>
+    <span class="t">Pose: serious: one finger raised as a gentle warning, a &#x27;but listen...&#x27; face</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Same character as in the sheet (Pinku): exactly the same face, hair, body, skin tone, clothes and art style. Pinku: Indian man about 25, slim, neat black hair with volume on top, rectangular black glasses, light stubble, open marigold-yellow zip hoodie over a plain white t-shirt. Pose: serious: one finger raised as a gentle warning, a &#x27;but listen...&#x27; face. Waist-up (cut at the waist), body turned slightly towards the LEFT of the picture, the whole head and both hands inside the frame, character centred and the same size as in the sheet. Plain flat light-grey background, no shadow, no text, no logos, no other objects or people. Portrait 3:4.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<div class="card star">
+  <div class="head"><span class="n">25</span> <b>⭐ p14_serious_open.png</b>
+    <span class="t">Same picture, mouth open (paste right after the pose above)</span>
+    <label class="done"><input type="checkbox"> done</label></div>
+  <textarea readonly rows="4">Edit the last image. Keep EVERYTHING exactly the same: pose, hands, framing, size, position, lighting, clothes, background. Change ONLY the mouth: open, mid-word, as if he is talking.</textarea>
+  <button onclick="cp(this)">Copy prompt</button>
+</div>
+
+<script>
+function cp(b){
+  const ta=b.previousElementSibling; ta.select();
+  const done=()=>{b.textContent='Copied ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Copy prompt';b.classList.remove('ok')},1500)};
+  if(navigator.clipboard){navigator.clipboard.writeText(ta.value).then(done,()=>{document.execCommand('copy');done()})}
+  else{document.execCommand('copy');done()}
+}
+</script>
+</body></html>

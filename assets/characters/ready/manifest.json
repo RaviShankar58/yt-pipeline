@@ -1,0 +1,101 @@
+{
+ "tinku": {
+  "t01_phone_worried": {
+   "src": "tinku/t01_phone_worried.png",
+   "open": "tinku/t01_phone_worried_open.png",
+   "blink": ""
+  },
+  "t02_asking": {
+   "src": "tinku/t02_asking.png",
+   "open": "tinku/t02_asking_open.png",
+   "blink": ""
+  },
+  "t03_confused": {
+   "src": "tinku/t03_confused.png",
+   "open": "",
+   "blink": ""
+  },
+  "t04_shocked": {
+   "src": "tinku/t04_shocked.png",
+   "open": "",
+   "blink": ""
+  },
+  "t06_sad": {
+   "src": "tinku/t06_sad.png",
+   "open": "",
+   "blink": ""
+  },
+  "t07_thinking": {
+   "src": "tinku/t07_thinking.png",
+   "open": "",
+   "blink": ""
+  },
+  "t08_mind_blown": {
+   "src": "tinku/t08_mind_blown.png",
+   "open": "",
+   "blink": ""
+  },
+  "t09_relieved": {
+   "src": "tinku/t09_relieved.png",
+   "open": "",
+   "blink": ""
+  },
+  "t10_nodding": {
+   "src": "tinku/t10_nodding.png",
+   "open": "tinku/t10_nodding_open.png",
+   "blink": ""
+  },
+  "t11_thumbs_up": {
+   "src": "tinku/t11_thumbs_up.png",
+   "open": "",
+   "blink": ""
+  },
+  "t12_listening": {
+   "src": "tinku/t12_listening.png",
+   "open": "",
+   "blink": "tinku/t12_listening_blink.png"
+  },
+  "t13_point_up": {
+   "src": "tinku/t13_point_up.png",
+   "open": "",
+   "blink": ""
+  }
+ },
+ "pinku": {
+  "p01_explaining": {
+   "src": "pinku/p01_explaining.png",
+   "open": "pinku/p01_explaining_open.png",
+   "blink": "pinku/p01_explaining_blink.png"
+  },
+  "p02_point_up": {
+   "src": "pinku/p02_point_up.png",
+   "open": "pinku/p02_point_up_open.png",
+   "blink": ""
+  },
+  "p04_presenting": {
+   "src": "pinku/p04_presenting.png",
+   "open": "pinku/p04_presenting_open.png",
+   "blink": ""
+  },
+  "p05_calculating": {
+   "src": "pinku/p05_calculating.png",
+   "open": "pinku/p05_calculating_open.png",
+   "blink": ""
+  },
+  "p06_thinking": {
+   "src": "pinku/p06_thinking.png",
+   "open": "",
+   "blink": ""
+  },
+  "p08_asking": {
+   "src": "pinku/p08_asking.png",
+   "open": "pinku/p08_asking_open.png",
+   "blink": ""
+  },
+  "p09_waiting": {
+   "src": "pinku/p09_waiting.png",
+   "open": "",
+   "blink": "pinku/p09_waiting_blink.png"
+  }
+ }
+}

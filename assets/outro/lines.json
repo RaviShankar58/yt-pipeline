@@ -1,0 +1,464 @@
+{
+ "_note": "Ending exchange after the punchline: 1) explainer asks, 2) asker replies, 3) subscribe line (over the end card). {ASKER}/{EXPLAINER} are replaced by the character names. One line from each list is picked at random, avoiding lines used in the last 20 Shorts (runs/_outro_history.json).",
+ "ask": [
+  {
+   "roman": "Samjha?",
+   "tts": "समझा?"
+  },
+  {
+   "roman": "Ab baat samajh aayi?",
+   "tts": "अब बात समझ आई?"
+  },
+  {
+   "roman": "Kuch samajh aaya, {ASKER}?",
+   "tts": "कुछ समझ आया, {ASKER}?"
+  },
+  {
+   "roman": "Ab clear hua?",
+   "tts": "अब clear हुआ?"
+  },
+  {
+   "roman": "Toh, dimaag ki batti jali?",
+   "tts": "तो, दिमाग की बत्ती जली?"
+  },
+  {
+   "roman": "Ab pata chala kyun hua?",
+   "tts": "अब पता चला क्यों हुआ?"
+  },
+  {
+   "roman": "Samajh gaye na, boss?",
+   "tts": "समझ गए ना, boss?"
+  },
+  {
+   "roman": "Ho gaya na sab clear?",
+   "tts": "हो गया ना सब clear?"
+  },
+  {
+   "roman": "Ab koi confusion?",
+   "tts": "अब कोई confusion?"
+  },
+  {
+   "roman": "Baat pakki samajh aayi?",
+   "tts": "बात पक्की समझ आई?"
+  },
+  {
+   "roman": "Ab toh samajh gaya hoga?",
+   "tts": "अब तो समझ गया होगा?"
+  },
+  {
+   "roman": "Kya kehte ho, samajh aaya?",
+   "tts": "क्या कहते हो, समझ आया?"
+  },
+  {
+   "roman": "Ab sawaal ka jawab mila?",
+   "tts": "अब सवाल का जवाब मिला?"
+  },
+  {
+   "roman": "Ab bata, kyun hua?",
+   "tts": "अब बता, क्यों हुआ?"
+  },
+  {
+   "roman": "Sab set hai ab dimaag mein?",
+   "tts": "सब set है अब दिमाग में?"
+  },
+  {
+   "roman": "Ab toh tension khatam?",
+   "tts": "अब तो tension खत्म?"
+  },
+  {
+   "roman": "Ab picture clear hai?",
+   "tts": "अब picture clear है?"
+  },
+  {
+   "roman": "Ab logic samajh aaya?",
+   "tts": "अब logic समझ आया?"
+  },
+  {
+   "roman": "Kahani samajh aayi, {ASKER}?",
+   "tts": "कहानी समझ आई, {ASKER}?"
+  },
+  {
+   "roman": "Toh, gutthi suljhi?",
+   "tts": "तो, गुत्थी सुलझी?"
+  },
+  {
+   "roman": "Ab bolo, samjhe ya nahi?",
+   "tts": "अब बोलो, समझे या नहीं?"
+  },
+  {
+   "roman": "Ab mamla clear hai?",
+   "tts": "अब मामला clear है?"
+  },
+  {
+   "roman": "Ab toh bulb jal gaya?",
+   "tts": "अब तो bulb जल गया?"
+  },
+  {
+   "roman": "Dekha, kitna simple tha?",
+   "tts": "देखा, कितना simple था?"
+  },
+  {
+   "roman": "Ab samajh mein aaya khel?",
+   "tts": "अब समझ में आया खेल?"
+  },
+  {
+   "roman": "Ab hisaab samajh aaya?",
+   "tts": "अब हिसाब समझ आया?"
+  },
+  {
+   "roman": "Samajh gaye ya ek baar aur?",
+   "tts": "समझ गए या एक बार और?"
+  },
+  {
+   "roman": "Ab jawab mil gaya na?",
+   "tts": "अब जवाब मिल गया ना?"
+  },
+  {
+   "roman": "Ab toh sab saaf hai?",
+   "tts": "अब तो सब साफ है?"
+  },
+  {
+   "roman": "Ab bata, kya seekha?",
+   "tts": "अब बता, क्या सीखा?"
+  },
+  {
+   "roman": "Toh, confusion door hua?",
+   "tts": "तो, confusion दूर हुआ?"
+  },
+  {
+   "roman": "Ab samjhe asli wajah?",
+   "tts": "अब समझे असली वजह?"
+  },
+  {
+   "roman": "Ab toh sab sense banta hai?",
+   "tts": "अब तो सब sense बनता है?"
+  },
+  {
+   "roman": "Clear, {ASKER} bhai?",
+   "tts": "Clear, {ASKER} भाई?"
+  },
+  {
+   "roman": "Ab dimaag mein ghanti baji?",
+   "tts": "अब दिमाग में घंटी बजी?"
+  }
+ ],
+ "reply": [
+  {
+   "roman": "Haan bhai, ekdum clear!",
+   "tts": "हाँ भाई, एकदम clear!"
+  },
+  {
+   "roman": "Achha, toh yeh baat thi!",
+   "tts": "अच्छा, तो यह बात थी!"
+  },
+  {
+   "roman": "Haan yaar, ab samajh aaya.",
+   "tts": "हाँ यार, अब समझ आया।"
+  },
+  {
+   "roman": "Bilkul! Dimaag ki batti jal gayi.",
+   "tts": "बिल्कुल! दिमाग की बत्ती जल गई।"
+  },
+  {
+   "roman": "Arre waah, itna simple tha!",
+   "tts": "अरे वाह, इतना simple था!"
+  },
+  {
+   "roman": "Haan, ab sab set hai.",
+   "tts": "हाँ, अब सब set है।"
+  },
+  {
+   "roman": "Samajh gaya, thank you bhai!",
+   "tts": "समझ गया, thank you भाई!"
+  },
+  {
+   "roman": "Ohh, ab pata chala!",
+   "tts": "ओह, अब पता चला!"
+  },
+  {
+   "roman": "Haan, ab koi confusion nahi.",
+   "tts": "हाँ, अब कोई confusion नहीं।"
+  },
+  {
+   "roman": "Pakka samajh gaya!",
+   "tts": "पक्का समझ गया!"
+  },
+  {
+   "roman": "Haan bhai, gutthi suljh gayi.",
+   "tts": "हाँ भाई, गुत्थी सुलझ गई।"
+  },
+  {
+   "roman": "Ab toh main sabko samjha sakta hoon!",
+   "tts": "अब तो मैं सबको समझा सकता हूँ!"
+  },
+  {
+   "roman": "Achha! Isliye aisa hua.",
+   "tts": "अच्छा! इसलिए ऐसा हुआ।"
+  },
+  {
+   "roman": "Haan, picture ekdum clear.",
+   "tts": "हाँ, picture एकदम clear।"
+  },
+  {
+   "roman": "Arre, yeh toh bada simple nikla!",
+   "tts": "अरे, यह तो बड़ा simple निकला!"
+  },
+  {
+   "roman": "Samajh gaya, ab tension nahi.",
+   "tts": "समझ गया, अब tension नहीं।"
+  },
+  {
+   "roman": "Haan bhai, mind blown!",
+   "tts": "हाँ भाई, mind blown!"
+  },
+  {
+   "roman": "Waah, kya baat hai! Samajh gaya.",
+   "tts": "वाह, क्या बात है! समझ गया।"
+  },
+  {
+   "roman": "Bilkul, ab logic samajh aaya.",
+   "tts": "बिल्कुल, अब logic समझ आया।"
+  },
+  {
+   "roman": "Haan, ab main bhi expert hoon!",
+   "tts": "हाँ, अब मैं भी expert हूँ!"
+  },
+  {
+   "roman": "Ohh, toh yeh tha asli khel!",
+   "tts": "ओह, तो यह था असली खेल!"
+  },
+  {
+   "roman": "Haan, bulb jal gaya!",
+   "tts": "हाँ, bulb जल गया!"
+  },
+  {
+   "roman": "Ekdum saaf! Thanks yaar.",
+   "tts": "एकदम साफ! Thanks यार।"
+  },
+  {
+   "roman": "Haan bhai, ab samjha kyun hua.",
+   "tts": "हाँ भाई, अब समझा क्यों हुआ।"
+  },
+  {
+   "roman": "Achha ji! Ab baat bani.",
+   "tts": "अच्छा जी! अब बात बनी।"
+  },
+  {
+   "roman": "Haan, ab ghar pe sabko bataunga!",
+   "tts": "हाँ, अब घर पे सबको बताऊँगा!"
+  },
+  {
+   "roman": "Samajh gaya, aur maza bhi aaya!",
+   "tts": "समझ गया, और मज़ा भी आया!"
+  },
+  {
+   "roman": "Haan yaar, ab sense banta hai.",
+   "tts": "हाँ यार, अब sense बनता है।"
+  },
+  {
+   "roman": "Arre haan! Itni si baat thi.",
+   "tts": "अरे हाँ! इतनी सी बात थी।"
+  },
+  {
+   "roman": "Haan bhai, sab samajh gaya.",
+   "tts": "हाँ भाई, सब समझ गया।"
+  },
+  {
+   "roman": "Ohho! Ab confusion door.",
+   "tts": "ओहो! अब confusion दूर।"
+  },
+  {
+   "roman": "Haan, hisaab clear hai!",
+   "tts": "हाँ, हिसाब clear है!"
+  },
+  {
+   "roman": "Ek number samjhaya, bhai!",
+   "tts": "एक number समझाया, भाई!"
+  },
+  {
+   "roman": "Haan, ab dimaag mein ghanti baj gayi.",
+   "tts": "हाँ, अब दिमाग में घंटी बज गई।"
+  },
+  {
+   "roman": "Bilkul clear, boss!",
+   "tts": "बिल्कुल clear, boss!"
+  }
+ ],
+ "subscribe": [
+  {
+   "speaker": "explainer",
+   "roman": "Tabhi toh kehta hoon, subscribe aur follow kar lo!",
+   "tts": "तभी तो कहता हूँ, subscribe और follow कर लो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Aise hi roz ek 'kyun' samajhna hai? Subscribe kar lo!",
+   "tts": "ऐसे ही रोज़ एक 'क्यों' समझना है? Subscribe कर लो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Isliye bolta hoon, channel subscribe karo!",
+   "tts": "इसलिए बोलता हूँ, channel subscribe करो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Roz aisi baatein chahiye? Toh subscribe aur follow karo!",
+   "tts": "रोज़ ऐसी बातें चाहिए? तो subscribe और follow करो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Agli kahani miss nahi karni? Subscribe kar lo!",
+   "tts": "अगली कहानी miss नहीं करनी? Subscribe कर लो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Bas isiliye, subscribe button daba do!",
+   "tts": "बस इसीलिए, subscribe button दबा दो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Samajhdaar log subscribe karte hain!",
+   "tts": "समझदार लोग subscribe करते हैं!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Toh der kis baat ki? Subscribe karo!",
+   "tts": "तो देर किस बात की? Subscribe करो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Aur aisi hi baaton ke liye, follow karte raho!",
+   "tts": "और ऐसी ही बातों के लिए, follow करते रहो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Kal ka 'kyun' bhi dekhna, subscribe karke!",
+   "tts": "कल का 'क्यों' भी देखना, subscribe करके!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Dimaag tez rakhna hai? Subscribe karo!",
+   "tts": "दिमाग तेज़ रखना है? Subscribe करो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Bell daba do, kal phir milte hain!",
+   "tts": "Bell दबा दो, कल फिर मिलते हैं!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Paise ki samajh badhani hai? Subscribe aur follow!",
+   "tts": "पैसे की समझ बढ़ानी है? Subscribe और follow!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Isliye toh kehta hoon, subscribe kar lo yaar!",
+   "tts": "इसलिए तो कहता हूँ, subscribe कर लो यार!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Roz ek nayi samajh, bas ek subscribe door!",
+   "tts": "रोज़ एक नई समझ, बस एक subscribe दूर!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Doston ko bhi bhejo, aur subscribe kar lo!",
+   "tts": "दोस्तों को भी भेजो, और subscribe कर लो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Aise sawaal aur bhi hain, subscribe karke dekho!",
+   "tts": "ऐसे सवाल और भी हैं, subscribe करके देखो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Follow kar lo, agla 'kyun' tayyar hai!",
+   "tts": "Follow कर लो, अगला 'क्यों' तैयार है!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Toh bas, subscribe karo aur samajhdaar bano!",
+   "tts": "तो बस, subscribe करो और समझदार बनो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Yahi toh hai asli gyaan, subscribe kar lo!",
+   "tts": "यही तो है असली ज्ञान, subscribe कर लो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Agle video mein aur maza, subscribe kar lo!",
+   "tts": "अगले video में और मज़ा, subscribe कर लो!"
+  },
+  {
+   "speaker": "explainer",
+   "roman": "Like, share, subscribe, aur follow! Bas itna hi!",
+   "tts": "Like, share, subscribe, और follow! बस इतना ही!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Main toh subscribe kar raha hoon, aap bhi kar lo!",
+   "tts": "मैं तो subscribe कर रहा हूँ, आप भी कर लो!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Ruko, pehle subscribe kar leta hoon!",
+   "tts": "रुको, पहले subscribe कर लेता हूँ!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Bhai, yeh channel toh subscribe karna padega!",
+   "tts": "भाई, यह channel तो subscribe करना पड़ेगा!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Ho gaya subscribe! Aap bhi kar lo, doston!",
+   "tts": "हो गया subscribe! आप भी कर लो, दोस्तों!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Ab se roz yahin aaunga, subscribe kar diya!",
+   "tts": "अब से रोज़ यहीं आऊँगा, subscribe कर दिया!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Bell bhi daba di! Aapne dabayi?",
+   "tts": "Bell भी दबा दी! आपने दबाई?"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Subscribe aur follow, dono kar diya!",
+   "tts": "Subscribe और follow, दोनों कर दिया!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Itni aasaan bhasha? Subscribe toh banta hai!",
+   "tts": "इतनी आसान भाषा? Subscribe तो बनता है!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Doston, aap bhi subscribe kar lo, maza aayega!",
+   "tts": "दोस्तों, आप भी subscribe कर लो, मज़ा आएगा!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Kal ka 'kyun' main miss nahi karunga, subscribed!",
+   "tts": "कल का 'क्यों' मैं miss नहीं करूँगा, subscribed!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Chalo, subscribe karke ghar walon ko bhi bhejta hoon!",
+   "tts": "चलो, subscribe करके घर वालों को भी भेजता हूँ!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "Aisi baatein roz chahiye, subscribe kar raha hoon!",
+   "tts": "ऐसी बातें रोज़ चाहिए, subscribe कर रहा हूँ!"
+  },
+  {
+   "speaker": "asker",
+   "roman": "{EXPLAINER} bhai, main toh fan ho gaya, subscribe!",
+   "tts": "{EXPLAINER} भाई, मैं तो fan हो गया, subscribe!"
+  }
+ ]
+}

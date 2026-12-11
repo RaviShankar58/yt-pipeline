@@ -1,0 +1,86 @@
+{
+ "p01_explaining.png": {
+  "mtime": 1796575312.8818784,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p01_explaining_blink.png": {
+  "mtime": 1796575341.4599395,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p01_explaining_open.png": {
+  "mtime": 1796575324.4307063,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p02_point_up.png": {
+  "mtime": 1796575352.9722836,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p02_point_up_open.png": {
+  "mtime": 1796575683.8577368,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p04_presenting.png": {
+  "mtime": 1796575718.4774299,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p04_presenting_open.png": {
+  "mtime": 1796576437.810594,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p05_calculating.png": {
+  "mtime": 1796576457.7301679,
+  "scale": 1.0,
+  "dx": -0.0633,
+  "dy": -0.0579
+ },
+ "p05_calculating_open.png": {
+  "mtime": 1796576496.0090787,
+  "scale": 1.0,
+  "dx": -0.0633,
+  "dy": -0.0579
+ },
+ "p06_thinking.png": {
+  "mtime": 1796576511.9276476,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p08_asking.png": {
+  "mtime": 1796576825.4436033,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p08_asking_open.png": {
+  "mtime": 1796576838.6618629,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p09_waiting.png": {
+  "mtime": 1796576849.215861,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ },
+ "p09_waiting_blink.png": {
+  "mtime": 1796576860.9462862,
+  "scale": 1.0,
+  "dx": 0.0,
+  "dy": 0.0
+ }
+}

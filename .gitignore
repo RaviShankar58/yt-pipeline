@@ -1,0 +1,15 @@
+# Secrets: never commit
+.env
+secrets/
+
+# Generated
+runs/
+video/out/
+video/node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.idea/
+.DS_Store
