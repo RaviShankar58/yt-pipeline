@@ -43,6 +43,10 @@
 
 ## Notes from videos (newest first)
 <!-- new notes go below this line -->
+### 2026-12-13 · Why is Nvidia renting its newest AI chips instead of selling them? (mixed · US-1)
+<!-- run:2026-12-13_short_why-is-nvidia-renting-ai-chips-instead-of-sellin -->
+- Video ✅: approved as it was.
+
 ### 2026-12-13 · Why does Russia own a piece of land trapped inside the EU? (map · US-2)
 <!-- run:2026-12-13_short_why-does-russia-own-a-piece-of-land-trapped-insi -->
 - Owner: the explanation was good and easy to understand; a few parts could be better (not named yet).

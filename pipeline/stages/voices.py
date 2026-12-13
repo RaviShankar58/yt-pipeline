@@ -25,7 +25,7 @@ PRESETS: dict[str, dict] = {
     "US-1": {"label": "American, clear and confident explainer", "provider": "gemini",
              "voice": "Charon", "asker": "Puck",
              "style": "energetic, confident and curious, like telling a friend something surprising",
-             "cps": {"explainer": 19.8, "asker": 19.7}},
+             "cps": {"explainer": 18.0, "asker": 17.0}},  # re-measured on the full Nvidia Short (was 19.8 / 19.7: 79 s estimated, 83.7 s real)
     "US-2": {"label": "American, high-energy", "provider": "gemini",
              "voice": "Fenrir", "asker": "Achird",
              "style": "high-energy and punchy, genuinely excited by every surprising fact",

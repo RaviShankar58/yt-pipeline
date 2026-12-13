@@ -14,7 +14,7 @@ Phases re-planned on 2026-12-13 for v2 (old Phases 2–5 replaced; see [`phases.
 |---|---|---|
 | 0. Setup & foundations | ✅ Done (2026-12-06) | A–E done, G not needed; mascot (F) replaced by the cast. See [`SETUP.md`](SETUP.md) |
 | 1. Research & verification | ✅ Done (2026-12-13) | Used for Shorts #1–6; closed with your OK |
-| 2. First English Shorts in the new style | 🔄 In progress | ✅ Map Short published 2026-12-13 (Kaliningrad, US-2 voice). Next: the character/mixed Short (Nvidia, researched, voice US-1 by rotation). Also built: two-level fact-check (about half the Claude tokens per video) and the owner's playbook (`playbook.md`). Built: English prompts, 4 rotating voices (US-1/2/3 Gemini, IN Sarvam), Whisper captions, global Discover, map toolkit with overlap avoidance, place lookup, scene crafting, scene library, assets, StoryShort render, visual check |
+| 2. First English Shorts in the new style | 🔄 In progress (goal met, waiting for your sign-off) | ✅ Map Short published 2026-12-13 (Kaliningrad, US-2 voice). ✅ Mixed Short published 2026-12-13 (Nvidia, US-1 voice, https://youtube.com/shorts/GaJ0BVh03RY), the first on the new script flow. Also built: two-level fact-check (about half the Claude tokens per video) and the owner's playbook (`playbook.md`). Built: English prompts, 4 rotating voices (US-1/2/3 Gemini, IN Sarvam), Whisper captions, global Discover, map toolkit with overlap avoidance, place lookup, scene crafting, scene library, assets, StoryShort render, visual check |
 | 3. Scene library, cast library, interactivity | ⬜ Not started | |
 | 4. Shorts at 5 a week | ⬜ Not started | |
 | 5. Long videos live | ⬜ Not started | |
@@ -139,7 +139,7 @@ Phases re-planned on 2026-12-13 for v2 (old Phases 2–5 replaced; see [`phases.
 ## To-do (later)
 
 
-- [ ] **Confirm the token cut on a real video:** the first fresh topic after Nvidia (Nvidia's facts were already fully checked the old way). Compare its `runs/_ledger.jsonl` totals with Kaliningrad's ~1M Claude tokens; the target is ~0.5M.
+- [x] ~~**Confirm the token cut on a real video**~~: done on the Nvidia Short (2026-12-13): ~206k Claude tokens vs Kaliningrad's ~1,020k.
 
 - [x] ~~Post the whisky Short~~: 🎉 published 2026-12-07 13:23 IST after your ✅: https://youtube.com/shorts/rKA4nH-DeaU (no re-render, new hashtags).
 - [ ] **→ Phase 2. Length estimate counts pauses:** the whisky script was estimated at 97 s but the explanation ran 107 s (the " || " beats and longer gaps aren't counted). Add them to the estimate so scripts stay under ~100 s. Seen again on 2026-12-08: the UPI script was estimated at 107 s (already over the limit; the one fix round didn't shorten it enough) and the voice ran 115.8 s. And on 2026-12-09: farm-size script est. 98 s, voice 104.8 s.
@@ -277,3 +277,8 @@ Phases re-planned on 2026-12-13 for v2 (old Phases 2–5 replaced; see [`phases.
   - **Old files:** the mascot ("Munshi ji", replaced by the cast) and `mascot_prep`, the Hindi prompt archive (`prompts/v1_hindi/`), the Hindi long-video topic list (`backlog/`, remade by `discover topics` when long videos start), the 6 Dec design mock-ups (`review/`), the character style options not chosen (`explore/round2`), the stand-in image, the rejected and extra pose images, and an empty PyCharm sample (`main.py`). Kept: `explore/round3` (Pinku and Tinku's style reference) and the accepted pose originals (`characters_prep` needs them).
   - **Local only (not in git):** deleted the test runs, the Kaliningrad Sarvam-voice copy, the demo renders (`video/out/`), and the stock clips, voice pieces and music copies of the 6 published Hindi Shorts. Their records and final videos are kept. `runs/` went from 2.1 GB to 0.3 GB.
   - Checked: every pipeline module loads, the StoryShort props build for Kaliningrad, and the video code type-checks.
+- **2026-12-13:** **Nvidia Short published** (https://youtube.com/shorts/GaJ0BVh03RY, mixed format, US-1 voice): the first video on the new flow. You approved the script and the video on Telegram without changes.
+  - **Fact check (Gemini):** 18 facts checked, 2 lines flagged as misleading (S1 overstated who the rent-only rule covers; S9 overstated when export licences are needed). The final edit fixed both with the corrected facts (X1, X2); code found none of the flagged wording left.
+  - **Visual check:** 9 serious problems (US cut by the frame edge, Singapore marker misplaced, overlapping labels, dark people icons, tick/cross colours swapped), fixed in the one scene fix round.
+  - **Claude tokens:** ~206k (Opus: draft 21k, revise 28k, final edit 25k, scene plan 39k, scene fix 46k; Sonnet: visual check 47k), $1.89 API-equivalent. Kaliningrad: ~1,020k, $3.94. Gemini: critique 40k, fact check 493k (3.8 min).
+  - **Length:** estimated 79 s, real 83.7 s. US-1's speaking-rate setting was measured on a short test and was too fast; re-measured on this video (explainer 18.0, asker 17.0 characters/s; was 19.8/19.7). US-2 matched within 2 s on Kaliningrad.
