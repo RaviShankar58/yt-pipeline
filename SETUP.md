@@ -160,6 +160,8 @@ Dashboard: https://console.cloud.google.com/home/dashboard?project=simplified-by
 
 ## F. Mascot ⏸ later
 
+> **Replaced (2026-12-13)** by the cast of characters (`assets/characters/`, PLAN §3.5). The mascot files and `mascot_prep` were removed; they're in git history (commit 9a8ab04).
+
 - **What:** "Munshi ji", an original illustrated character with 12 poses plus a profile picture, made in the Gemini app.
 - **How:** follow `assets/mascot/PROMPTS.md`. Save files to `assets/mascot/raw/`, then Claude runs
   `python -m pipeline.tools.mascot_prep` (removes backgrounds, trims, resizes, makes a contact sheet).
@@ -229,5 +231,5 @@ Dashboard: https://console.cloud.google.com/home/dashboard?project=simplified-by
 | YouTube app file and sign-in token | `secrets/client_secret.json`, `secrets/youtube_token.json` |
 | Homepage and privacy policy (source) | `site/` (live on your GitHub Pages) |
 | Logo and wordmark | `assets/brand/` |
-| Mascot prompts and images | `assets/mascot/` |
+| Characters (cast), prompts and poses | `assets/characters/` (see its `GUIDE.md`) |
 | Connection tests | `.venv/bin/python -m pipeline.selftest keys \| claude \| gemini \| gemini_api \| telegram \| pixabay \| all` |

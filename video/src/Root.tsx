@@ -3,9 +3,6 @@ import { Composition, Still } from "remotion";
 import { BrandTest } from "./compositions/BrandTest";
 import { BrandLogoSquare, LogoMark, Wordmark } from "./compositions/Logo";
 import { LogoR } from "./compositions/LogoR";
-import { EndCard, endCardDefaults } from "./compositions/EndCard";
-import { Short, shortDefaults, ShortProps } from "./compositions/Short";
-import { ShortDuo, shortDuoDefaults, ShortDuoProps } from "./compositions/ShortDuo";
 import { MapDemo, mapDemoDefaults, mapDemoDuration, MapDemoProps } from "./map/MapDemo";
 import { StoryShort, storyShortDefaults } from "./story/StoryShort";
 import { ChannelBanner, channelBannerDefaults, ChannelLogo } from "./compositions/ChannelArt";
@@ -25,27 +22,6 @@ export const RemotionRoot: React.FC = () => (
 
     <Still id="ChannelBanner" component={ChannelBanner} width={2560} height={1440} defaultProps={channelBannerDefaults} />
     <Still id="ChannelLogo" component={ChannelLogo} width={800} height={800} />
-    <Composition id="EndCard" component={EndCard} width={1080} height={1920} fps={30} durationInFrames={90} defaultProps={endCardDefaults} />
-    <Composition
-      id="Short"
-      component={Short}
-      width={1080}
-      height={1920}
-      fps={30}
-      durationInFrames={150}
-      defaultProps={shortDefaults}
-      calculateMetadata={({ props }: { props: ShortProps }) => ({ durationInFrames: props.durationInFrames, fps: props.fps })}
-    />
-    <Composition
-      id="ShortDuo"
-      component={ShortDuo}
-      width={1080}
-      height={1920}
-      fps={30}
-      durationInFrames={120}
-      defaultProps={shortDuoDefaults}
-      calculateMetadata={({ props }: { props: ShortDuoProps }) => ({ durationInFrames: props.durationInFrames, fps: props.fps })}
-    />
     <Composition
       id="MapDemo"
       component={MapDemo}

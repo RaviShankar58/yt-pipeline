@@ -81,16 +81,16 @@ flowchart LR
 .
 ├── pipeline/
 │   ├── lanes/          # end-to-end flows: shorts.py (daily Short), pack.py (research pack)
-│   ├── stages/         # discover, research, verify, script, voice, visuals, direct, render, fix, publish, outro
+│   ├── stages/         # discover, research, verify, script, voices, voice, captions, craft, assets, render, check, fix, publish, outro
 │   ├── common/         # LLM backends (claude.py, gemini.py), run folders, YouTube client, page fetching
 │   ├── review/         # Telegram approval bot
-│   ├── tools/          # one-off asset prep (character and mascot images)
+│   ├── tools/          # asset prep: character cut-outs, maps, place lookup
 │   ├── config.py       # settings loaded from .env
 │   └── selftest.py     # checks for every external connection
 ├── prompts/            # every LLM prompt as a plain Markdown file, plus the style guide
-├── video/              # Remotion project (templates: ShortDuo, Short, EndCard, Logo)
+├── video/              # Remotion project (StoryShort and its scenes, map toolkit, channel art, logos)
 ├── assets/             # brand, characters, music, outro lines
-├── backlog/            # scored long-video topic ideas
+├── backlog/            # scored long-video topic ideas (made by `discover topics` when long videos start)
 ├── site/               # homepage + privacy policy (GitHub Pages, needed for Google OAuth)
 ├── PLAN.md             # product requirements
 ├── phases.md           # build plan, phase by phase

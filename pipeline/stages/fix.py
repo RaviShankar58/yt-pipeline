@@ -85,8 +85,6 @@ def fix_round(run: Run, note: str) -> bool:
     """Plan and apply the one fix round. True = a new render.mp4 is ready to review; False = stopped
     (the owner is told on Telegram why)."""
     from pipeline.review import telegram
-    from pipeline.stages import direct, render, script, visuals, voice
-
     st = run.status().get("stages", {}).get("fix", {}).get("state")
     if st in ("done", "stopped"):
         print(f"  Fix round already used ({st}): no second automatic round.")
@@ -111,25 +109,7 @@ def fix_round(run: Run, note: str) -> bool:
                        + ("\nNot in this round (needs a hand change): " + "; ".join(hand) if hand else "")
                        + "\nThe new video will come here in a few minutes.")
     print(f"  Fix round: {p['summary']}")
-    if "format" in run.read_json("script.json"):
-        did = _apply_v2(run, note, p)
-        run.set_stage("fix", "done", summary=p["summary"], did=did, hand_fix=hand)
-        return True
-    did = []
-    if p["redo_script"]:
-        script.apply_feedback(run, note + "\n\nWhat this means for the script: " + p["script_note"], stage="fix_script")
-        voice.voice(run)  # unchanged lines are reused
-        visuals.visuals(run)
-        did.append("script")
-    if p["music"] != "keep":
-        overrides = run.read_json("overrides.json") if run.file("overrides.json").exists() else {}
-        run.write_json("overrides.json", {**overrides, "music": p["music"]})
-        did.append(f"music {p['music']}")
-    if p["redo_script"] or p["redo_staging"]:
-        direct.direct(run, feedback=p["staging_note"] if p["redo_staging"] else "")
-        if p["redo_staging"]:
-            did.append("staging")
-    render.render(run)
+    did = _apply_v2(run, note, p)
     run.set_stage("fix", "done", summary=p["summary"], did=did, hand_fix=hand)
     return True
 
