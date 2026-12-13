@@ -5,6 +5,10 @@ secrets/
 # Generated
 runs/
 video/out/
+# Map toolkit: raw NASA / Natural Earth downloads and generated base maps / crops (rebuild with map_prep)
+assets/maps/raw/
+assets/maps/base_*.jpg
+assets/maps/crops/
 video/node_modules/
 __pycache__/
 *.pyc
@@ -13,3 +17,4 @@ __pycache__/
 # Editors / OS
 .idea/
 .DS_Store
+playbook.proposed.md

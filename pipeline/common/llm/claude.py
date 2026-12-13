@@ -33,18 +33,20 @@ def ask_claude(
     system: str,
     schema: dict | None = None,
     web: bool = False,
+    read_files: bool = False,
     stage: str = "adhoc",
     run: Run | None = None,
     model: str | None = None,
     effort: str | None = None,
     timeout_s: int = 1800,
 ) -> LLMResult:
-    """Ask Claude. `web=True` lets it search the web and open pages (needed for fact-checks)."""
+    """Ask Claude. `web=True` lets it search the web and open pages (needed for fact-checks). `read_files=True`
+    lets it open files in the run folder (e.g. frames to look at in the visual check; claude_code backend only)."""
     backend = config.CLAUDE_BACKEND
-    model = model or config.CLAUDE_MODEL
+    model = model or config.claude_model(stage)
     effort = effort or config.CLAUDE_EFFORT
     if backend == "claude_code":
-        result = _claude_code(prompt, system, schema, web, model, effort, run, timeout_s)
+        result = _claude_code(prompt, system, schema, web, model, effort, run, timeout_s, read_files)
     elif backend == "anthropic_api":
         result = _anthropic_api(prompt, system, schema, web, model, effort, timeout_s)
     else:
@@ -58,9 +60,9 @@ def ask_claude(
 # --------------------------------------------------------------------------
 # Backend: Claude Code script mode (options B and C)
 # --------------------------------------------------------------------------
-def _claude_code(prompt, system, schema, web, model, effort, run, timeout_s) -> LLMResult:
+def _claude_code(prompt, system, schema, web, model, effort, run, timeout_s, read_files=False) -> LLMResult:
     exe = shutil.which("claude") or str(Path.home() / ".local/bin/claude")
-    tools = "WebSearch,WebFetch" if web else ""
+    tools = ",".join([*(["WebSearch", "WebFetch"] if web else []), *(["Read"] if read_files else [])])
     cmd = [
         exe, "-p",
         "--output-format", "json",
@@ -73,7 +75,7 @@ def _claude_code(prompt, system, schema, web, model, effort, run, timeout_s) -> 
         "--no-session-persistence",
         "--permission-prompts", "none",    # anything not allowed is denied, never waits
     ]
-    if web:
+    if tools:
         cmd += ["--allowedTools", tools]
     if schema is not None:
         cmd += ["--json-schema", json.dumps(schema)]

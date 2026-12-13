@@ -33,9 +33,27 @@ SCHEMA = {
 }
 
 
+def _video_summary_v2(run: Run) -> str:
+    """What the rejected v2 video contained: the lines, then the shots (type, time, what it showed)."""
+    script = run.read_json("script.json")
+    names = {"asker": outro.ASKER, "explainer": outro.EXPLAINER}
+    rows = [f"{s['id']} {names.get(s['speaker'], '')}: {s['narration_roman']}" for s in script["scenes"]]
+    shots = []
+    if run.file("scenes.json").exists():
+        for k, sh in enumerate(run.read_json("scenes.json")["shots"], 1):
+            shots.append(f"Shot {k} · {sh['type']} · {sh.get('start', 0):.1f}–{sh.get('end', 0):.1f}s (line {sh['line']}): "
+                         f"{sh['why']}")
+    music = run.read_json("music.json").get("title", "") if run.file("music.json").exists() else "none"
+    secs = run.status().get("stages", {}).get("render", {}).get("seconds", "?")
+    return (f"Title: {script['title']}\nLength: {secs}s · Music: {music}\n\nLines:\n" + "\n".join(rows)
+            + "\n\nShots:\n" + "\n".join(shots))
+
+
 def _video_summary(run: Run) -> str:
     """What the rejected video contained, line by line: who says what, poses, and the panel."""
     script = run.read_json("script.json")
+    if "format" in script:
+        return _video_summary_v2(run)
     staged = {d["id"]: d for d in run.read_json("direction.json")["scenes"]} if run.file("direction.json").exists() else {}
     names = {"asker": outro.ASKER, "explainer": outro.EXPLAINER}
     rows = []
@@ -93,6 +111,10 @@ def fix_round(run: Run, note: str) -> bool:
                        + ("\nNot in this round (needs a hand change): " + "; ".join(hand) if hand else "")
                        + "\nThe new video will come here in a few minutes.")
     print(f"  Fix round: {p['summary']}")
+    if "format" in run.read_json("script.json"):
+        did = _apply_v2(run, note, p)
+        run.set_stage("fix", "done", summary=p["summary"], did=did, hand_fix=hand)
+        return True
     did = []
     if p["redo_script"]:
         script.apply_feedback(run, note + "\n\nWhat this means for the script: " + p["script_note"], stage="fix_script")
@@ -110,6 +132,30 @@ def fix_round(run: Run, note: str) -> bool:
     render.render(run)
     run.set_stage("fix", "done", summary=p["summary"], did=did, hand_fix=hand)
     return True
+
+
+def _apply_v2(run: Run, note: str, p: dict) -> list[str]:
+    """v2 fix: script -> voice -> captions -> new shot plan, or a revised shot plan; music; then assets and render."""
+    from pipeline.stages import assets, captions, craft, render, script, voice
+
+    did = []
+    if p["redo_script"]:
+        script.apply_feedback(run, note + "\n\nWhat this means for the script: " + p["script_note"], stage="fix_script")
+        voice.voice(run)  # unchanged lines are reused
+        captions.captions(run)
+        craft.craft(run, feedback=p["staging_note"] if p["redo_staging"] else "", fresh=True)
+        did.append("script")
+    elif p["redo_staging"]:
+        craft.craft(run, feedback=note + "\n\nWhat this means for the shots: " + p["staging_note"])
+    if p["redo_staging"]:
+        did.append("scenes")
+    if p["music"] != "keep":
+        overrides = run.read_json("overrides.json") if run.file("overrides.json").exists() else {}
+        run.write_json("overrides.json", {**overrides, "music": p["music"]})
+        did.append(f"music {p['music']}")
+    assets.build(run)
+    render.render_story(run)
+    return did
 
 
 def main() -> None:

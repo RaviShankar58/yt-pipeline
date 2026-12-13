@@ -67,7 +67,7 @@ def upload_private(
     title: str,
     description: str = "",
     tags: list[str] | None = None,
-    language: str = "hi",
+    language: str = "en",
     category_id: str = CATEGORY_EDUCATION,
 ) -> str:
     """Upload a video as PRIVATE. Returns the video id. Publishing is a separate, approved step."""

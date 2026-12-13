@@ -5,7 +5,11 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 220.0,
-  "credit": "\"Wallpaper\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Wallpaper\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "hopeful",
+   "curious"
+  ]
  },
  {
   "file": "Carefree.mp3",
@@ -13,7 +17,10 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 205.1,
-  "credit": "\"Carefree\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Carefree\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "hopeful"
+  ]
  },
  {
   "file": "Local_Forecast_-_Elevator.mp3",
@@ -21,7 +28,11 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 189.1,
-  "credit": "\"Local Forecast - Elevator\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Local Forecast - Elevator\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "calm",
+   "curious"
+  ]
  },
  {
   "file": "Lobby_Time.mp3",
@@ -29,7 +40,10 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 193.1,
-  "credit": "\"Lobby Time\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Lobby Time\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "calm"
+  ]
  },
  {
   "file": "Easy_Lemon.mp3",
@@ -37,7 +51,12 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 126.3,
-  "credit": "\"Easy Lemon\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Easy Lemon\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "calm",
+   "curious",
+   "hopeful"
+  ]
  },
  {
   "file": "Daily_Beetle.mp3",
@@ -45,7 +64,10 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 316.8,
-  "credit": "\"Daily Beetle\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Daily Beetle\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "hopeful"
+  ]
  },
  {
   "file": "Life_of_Riley.mp3",
@@ -53,7 +75,10 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 235.3,
-  "credit": "\"Life of Riley\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Life of Riley\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "hopeful"
+  ]
  },
  {
   "file": "Investigations.mp3",
@@ -61,7 +86,12 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 93.5,
-  "credit": "\"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "tense",
+   "curious",
+   "dramatic"
+  ]
  },
  {
   "file": "Airport_Lounge.mp3",
@@ -69,7 +99,10 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 307.6,
-  "credit": "\"Airport Lounge\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Airport Lounge\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "calm"
+  ]
  },
  {
   "file": "Deliberate_Thought.mp3",
@@ -77,6 +110,11 @@
   "artist": "Kevin MacLeod",
   "license": "CC BY 4.0",
   "duration": 177.4,
-  "credit": "\"Deliberate Thought\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+  "credit": "\"Deliberate Thought\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0",
+  "moods": [
+   "tense",
+   "dramatic",
+   "curious"
+  ]
  }
 ]

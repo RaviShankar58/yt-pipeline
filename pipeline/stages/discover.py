@@ -4,10 +4,12 @@
     python -m pipeline.stages.discover news --ask           # ...and ask the owner on Telegram which one
     python -m pipeline.stages.discover topics --count 45    # score long-video topics -> backlog/
 
-News lane: read English and Hindi business feeds, drop noise and duplicates; Gemini shortlists
-10 stories (with what a viewer would search for); the pipeline measures how much each one is
-being watched on YouTube this week (+ Google Trends India); the best 5 by combined score
--> runs/<date>_discover_news/candidates.json (+ .md), optionally sent to Telegram to choose.
+News lane (v2, English, global): code collects the signals: world headlines (Google News, BBC,
+Al Jazeera, Reuters, NASA Earth Observatory, GDACS alerts; Reddit when it lets us in), Wikipedia's
+most-viewed pages, famous events on this date, Google Trends (US, UK, India) and YouTube's most
+popular videos. Gemini shortlists 10 stories (news and evergreen); the pipeline measures how much
+each one is watched on YouTube; the best 5 by combined score -> runs/<date>_discover_news/
+candidates.json (+ .md), optionally sent to Telegram to choose.
 
 Long lane: Gemini proposes topics across the five pillars; YouTube search data (what
 already exists, its views and age) measures demand and the gap; the combined score
@@ -37,59 +39,62 @@ BACKLOG_DIR = config.ROOT / "backlog"
 TOPICS_CSV = BACKLOG_DIR / "topics.csv"
 
 
-def _gnews(site: str, extra: str = "", lang: str = "en") -> str:
-    q = f"site:{site}+{extra}+when:1d" if extra else f"site:{site}+when:1d"
-    if lang == "hi":
-        return f"https://news.google.com/rss/search?q={q}&hl=hi&gl=IN&ceid=IN:hi"
-    return f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
+def _gn_topic(topic: str, edition: str = "US") -> str:
+    """A Google News section feed (WORLD, SCIENCE, BUSINESS, NATION) for an English edition."""
+    hl = {"US": "en-US", "IN": "en-IN", "GB": "en-GB"}[edition]
+    return f"https://news.google.com/rss/headlines/section/topic/{topic}?hl={hl}&gl={edition}&ceid={edition}:en"
 
 
-# Direct RSS where the site allows it; Google News for sites that block feed readers.
+def _gn_search(q: str) -> str:
+    return f"https://news.google.com/rss/search?q={q}+when:1d&hl=en-US&gl=US&ceid=US:en"
+
+
+# World headlines (v2: English, global stories). Reddit usually refuses automated readers (403/429):
+# it stays in the list and is skipped quietly when it fails.
 FEEDS = [
-    # English
-    ("Economic Times", "https://economictimes.indiatimes.com/rssfeedstopstories.cms"),
-    ("Economic Times", "https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms"),
-    ("Economic Times", "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"),
-    ("Economic Times", "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms"),
-    ("Mint", "https://www.livemint.com/rss/companies"),
-    ("Mint", "https://www.livemint.com/rss/markets"),
-    ("Mint", "https://www.livemint.com/rss/economy"),
-    ("Mint", "https://www.livemint.com/rss/money"),
-    ("Inc42", "https://inc42.com/feed/"),
-    ("BusinessLine", "https://www.thehindubusinessline.com/feeder/default.rss"),
-    ("Moneycontrol", _gnews("moneycontrol.com")),
-    ("Business Standard", _gnews("business-standard.com")),
-    ("Financial Express", _gnews("financialexpress.com")),
-    ("Reuters", _gnews("reuters.com", "India")),
-    # Hindi: what Hindi viewers are already hearing about
-    ("ABP Live (Hindi)", "https://www.abplive.com/business/feed"),
-    ("Dainik Bhaskar (Hindi)", "https://www.bhaskar.com/rss-v1--category-1051.xml"),
-    ("Zee Business (Hindi)", _gnews("zeebiz.com/hindi", lang="hi")),
-    ("Navbharat Times (Hindi)", _gnews("navbharattimes.indiatimes.com/business", lang="hi")),
-    ("Aaj Tak (Hindi)", _gnews("aajtak.in/business", lang="hi")),
-    ("Google News Hindi: Business", "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=hi&gl=IN&ceid=IN:hi"),
+    ("Google News World", _gn_topic("WORLD", "US")),
+    ("Google News World (India)", _gn_topic("WORLD", "IN")),
+    ("Google News India", _gn_topic("NATION", "IN")),
+    ("Google News Science", _gn_topic("SCIENCE", "US")),
+    ("Google News Business", _gn_topic("BUSINESS", "US")),
+    ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
+    ("Reuters", _gn_search("site:reuters.com+world")),
+    ("NASA Earth Observatory", "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss"),
+    ("GDACS disaster alerts", "https://www.gdacs.org/xml/rss.xml"),
+    ("Reddit r/worldnews", "https://www.reddit.com/r/worldnews/top/.rss?t=day"),
+    ("Reddit r/geopolitics", "https://www.reddit.com/r/geopolitics/top/.rss?t=day"),
+    ("Reddit r/todayilearned", "https://www.reddit.com/r/todayilearned/top/.rss?t=day"),
 ]
-TRENDS_RSS = "https://trends.google.com/trending/rss?geo=IN"
+SRC_KEYS = ("source", "publisher", "publisher_url", "title", "link", "published")
+OPTIONAL_SOURCES = {"Reddit r/worldnews", "Reddit r/geopolitics", "Reddit r/todayilearned"}
+TRENDS_GEOS = ["US", "GB", "IN"]
+TRENDS_RSS = "https://trends.google.com/trending/rss?geo={geo}"
+WIKI_TOP = "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{d:%Y/%m/%d}"
+WIKI_ONTHISDAY = "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected/{d:%m/%d}"
+WIKI_UA = {"User-Agent": "news-digest-script/1.0 (personal, non-commercial)"}
+YT_POPULAR = [(r, c) for r in ("US", "GB", "IN") for c in ("25", "27", "28")]  # News, Education, Sci & Tech
 
 NOISE = re.compile(
-    r"stocks? to (buy|watch)|target price|buy or sell|share price (today|live)|live updates|\blive:|"
-    r"\b(sensex|nifty)\b.{0,40}\b(points|closes|ends|opens|today)\b|gmp\b|subscription status|"
-    r"horoscope|quiz|crossword|photos:|in pics|watch:|video:|top gainers|top losers|"
-    r"stock market today|market outlook|trade setup|"
-    r"राशिफल|लाइव अपडेट|\bLIVE\b|टॉप गेनर|शेयर बाजार आज|स्टॉक्स? टू बाय|ये शेयर खरीद",
+    r"live updates|\blive:|\bLIVE\b|horoscope|quiz|crossword|wordle|photos:|in pics|watch:|video:|"
+    r"stocks? to (buy|watch)|target price|buy or sell|share price (today|live)|stock market today|"
+    r"\b(sensex|nifty|dow|s&p 500|nasdaq)\b.{0,40}\b(points|closes|ends|opens|today)\b|"
+    r"\b(vs\.?|v)\b.{0,30}\b(score|highlights|prediction)\b|green (earthquake|flood|cyclone|tropical)",
     re.I,
 )
+WIKI_SKIP = re.compile(r"^(Main_Page|Special:|Wikipedia:|Portal:|File:|Help:|Template:|Category:|Talk:|User:|-$)"
+                       r"|^(XXX|Cleopatra|Bible|Deaths_in_)", re.I)
 
 
 # =============================================================================
-# News lane
+# News lane (daily Short)
 # =============================================================================
-def _get_feed(url: str):
+def _get_feed(url: str, retry: bool = True):
     import feedparser
 
     for attempt in range(3):
         r = requests.get(url, headers=UA, timeout=25)
-        if r.status_code == 429 and attempt < 2:  # Google News rate limit: wait and retry
+        if r.status_code == 429 and retry and attempt < 2:  # Google News rate limit: wait and retry
             time.sleep(5 * (attempt + 1))
             continue
         r.raise_for_status()
@@ -97,84 +102,158 @@ def _get_feed(url: str):
     return feedparser.parse(b"")
 
 
-def fetch_news(hours: int = 30) -> list[dict]:
+def fetch_news(hours: int = 30) -> tuple[list[dict], dict[str, int]]:
+    """World headlines from the last `hours`, near-duplicates merged. Also returns how many each source gave."""
     from rapidfuzz import fuzz
 
     now = time.time()
     items: list[dict] = []
+    per_source: dict[str, int] = {}
     for source, url in FEEDS:
+        optional = source in OPTIONAL_SOURCES
         try:
-            feed = _get_feed(url)
+            feed = _get_feed(url, retry=not optional)
         except requests.RequestException as e:
-            print(f"  ! {source}: {e}")
+            per_source[source] = 0
+            if not optional:
+                print(f"  ! {source}: {str(e)[:120]}")
             continue
         if "news.google.com" in url:
             time.sleep(1.5)  # be gentle with Google News
+        n = 0
         for e in feed.entries:
             title = html.unescape(e.get("title", "")).strip()
-            publisher = re.sub(r"\s*\((Hindi|English)\)\s*$", "", source)
+            publisher, publisher_url = source, ""
             if "news.google.com" in url:
                 m = re.search(r"\s+-\s+([^-]+)$", title)  # " - Publisher" at the end
                 publisher = ((e.get("source") or {}).get("title") or (m.group(1) if m else "")).strip()
+                publisher_url = (e.get("source") or {}).get("href", "")  # the publisher's site (the link is a redirect)
                 title = re.sub(r"\s+-\s+[^-]+$", "", title)
                 summary = ""
             else:
                 summary = re.sub(r"<[^>]+>", " ", html.unescape(e.get("summary", "")))
                 summary = re.sub(r"\s+", " ", summary).strip()[:220]
+            if source.startswith("GDACS") and not re.search(r"\b(orange|red)\b", title, re.I):
+                continue  # only serious alerts
             pub = e.get("published_parsed") or e.get("updated_parsed")
             age_h = (now - time.mktime(pub)) / 3600 if pub else None
-            if not title or (age_h is not None and age_h > hours) or NOISE.search(title):
+            max_h = hours * 3 if source.startswith(("NASA", "GDACS")) else hours  # slower feeds
+            if not title or (age_h is not None and age_h > max_h) or NOISE.search(title):
                 continue
-            items.append({"source": source, "publisher": publisher, "title": title, "summary": summary,
+            n += 1
+            items.append({"source": source, "publisher": publisher, "publisher_url": publisher_url,
+                          "title": title, "summary": summary,
                           "link": e.get("link", ""), "hours_ago": round(age_h, 1) if age_h is not None else None,
                           "published": time.strftime("%Y-%m-%dT%H:%M:%SZ", pub) if pub else ""})
+        per_source[source] = n
 
-    # Merge near-duplicate headlines (same story, several outlets). Cross-language duplicates
-    # (Hindi vs English) are merged by Gemini instead.
     items.sort(key=lambda x: x["hours_ago"] if x["hours_ago"] is not None else 99)
     kept: list[dict] = []
     for it in items:
         for k in kept:
             if fuzz.token_set_ratio(it["title"].lower(), k["title"].lower()) >= 88:
-                k["also"].append({key: it[key] for key in ("source", "publisher", "title", "link", "published")})
+                k["also"].append({key: it[key] for key in SRC_KEYS})
                 break
         else:
             kept.append({**it, "also": []})
-    for i, it in enumerate(kept, 1):
-        it["id"] = i
-    return kept
+    return kept, per_source
 
 
 def fetch_trends() -> list[dict]:
-    """Google Trends India 'trending now' (top searches, all topics)."""
-    try:
-        feed = _get_feed(TRENDS_RSS)
-    except requests.RequestException as e:
-        print(f"  ! Google Trends: {e}")
-        return []
-    return [{"term": e.get("title", ""), "traffic": e.get("ht_approx_traffic", ""),
-             "news": e.get("ht_news_item_title", "")} for e in feed.entries]
+    """Google Trends 'trending now' in the US, UK and India (top searches, all topics)."""
+    out = []
+    for geo in TRENDS_GEOS:
+        try:
+            feed = _get_feed(TRENDS_RSS.format(geo=geo))
+        except requests.RequestException as e:
+            print(f"  ! Google Trends {geo}: {e}")
+            continue
+        out += [{"geo": geo, "term": e.get("title", ""), "traffic": e.get("ht_approx_traffic", ""),
+                 "news": e.get("ht_news_item_title", "")} for e in feed.entries[:15]]
+    return out
+
+
+def fetch_wiki_top(n: int = 40) -> list[dict]:
+    """Wikipedia's most-viewed English pages (yesterday, or the day before if yesterday isn't out yet)."""
+    for back in (1, 2):
+        d = datetime.now(timezone.utc) - timedelta(days=back)
+        try:
+            r = requests.get(WIKI_TOP.format(d=d), headers=WIKI_UA, timeout=20)
+        except requests.RequestException as e:
+            print(f"  ! Wikipedia most-viewed: {e}")
+            return []
+        if r.status_code == 200:
+            arts = r.json()["items"][0]["articles"]
+            out = [{"title": a["article"].replace("_", " "), "views": a["views"], "date": f"{d:%Y-%m-%d}",
+                    "link": f"https://en.wikipedia.org/wiki/{a['article']}"}
+                   for a in arts if not WIKI_SKIP.search(a["article"])]
+            return out[:n]
+    return []
+
+
+def fetch_on_this_day(days_ahead: int = 1) -> list[dict]:
+    """Famous events on today's (and tomorrow's) date in history, from Wikipedia's 'selected anniversaries'."""
+    out = []
+    today = datetime.now(IST)
+    for k in range(days_ahead + 1):
+        d = today + timedelta(days=k)
+        try:
+            r = requests.get(WIKI_ONTHISDAY.format(d=d), headers=WIKI_UA, timeout=20)
+            r.raise_for_status()
+        except requests.RequestException as e:
+            print(f"  ! Wikipedia on this day: {e}")
+            continue
+        for ev in r.json().get("selected", []):
+            year = ev.get("year")
+            page = (ev.get("pages") or [{}])[0]
+            out.append({"date": f"{d:%d %b}", "year": year, "years_ago": d.year - year if year else None,
+                        "text": ev.get("text", ""),
+                        "link": (page.get("content_urls", {}).get("desktop", {}) or {}).get("page", "")})
+    return out
+
+
+def fetch_youtube_popular(yt) -> list[dict]:
+    """Most popular videos today in the US, UK and India (News, Education, Science & Tech): 1 unit a call."""
+    out, seen = [], set()
+    for region, cat in YT_POPULAR:
+        try:
+            resp = yt.videos().list(part="snippet,statistics", chart="mostPopular", regionCode=region,
+                                    videoCategoryId=cat, maxResults=10).execute()
+        except Exception:  # noqa: BLE001 — some region/category charts don't exist
+            continue
+        for v in resp.get("items", []):
+            if v["id"] in seen:
+                continue
+            seen.add(v["id"])
+            out.append({"region": region, "category": cat, "title": v["snippet"]["title"],
+                        "channel": v["snippet"]["channelTitle"],
+                        "views": int(v.get("statistics", {}).get("viewCount", 0) or 0)})
+    return out
 
 
 INTEREST_BANDS = [50_000, 200_000, 1_000_000, 3_000_000]  # views on the top 5 recent videos -> 1..5
+INTEREST_BANDS_EVERGREEN = [500_000, 2_000_000, 10_000_000, 30_000_000]  # top 5 of the last year
 
 
-def youtube_interest(yt, query: str, days: int = 7) -> dict:
-    """How much is this being watched on YouTube right now? Views of the top recent videos for the query."""
+def youtube_interest(yt, query: str, days: int = 7, bands: list[int] = INTEREST_BANDS) -> dict:
+    """How much is this being watched on YouTube? Views of the top videos for the query in the last `days`
+    (worldwide, English). 100 units a search."""
     from pipeline.common import youtube
 
     after = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     resp = yt.search().list(part="id", q=query, type="video", order="relevance", publishedAfter=after,
-                            regionCode="IN", relevanceLanguage="hi", maxResults=20).execute()
+                            relevanceLanguage="en", maxResults=20).execute()
     vids = youtube.video_details(yt, [i["id"]["videoId"] for i in resp.get("items", []) if i["id"].get("videoId")])
     vids.sort(key=lambda v: v["views"], reverse=True)
     top5 = sum(v["views"] for v in vids[:5])
     top = vids[0] if vids else None
-    return {"query": query, "videos": len(vids), "top5_views": top5, "score": _band(top5, INTEREST_BANDS),
+    return {"query": query, "days": days, "videos": len(vids), "top5_views": top5, "score": _band(top5, bands),
             "top_video": {"title": top["title"], "channel": top["channel"], "views": top["views"],
                           "url": f"https://youtu.be/{top['id']}"} if top else None}
 
 
+PICK_SCORES = ["curiosity", "global_interest", "clear_story", "visual", "evergreen", "safety"]
+MAX_TOTAL = 5 * len(PICK_SCORES) + 5 + 1  # + YouTube interest (/5) + 1 for a Google Trends match
 RANK_SCHEMA = {
     "type": "object",
     "properties": {
@@ -186,21 +265,22 @@ RANK_SCHEMA = {
                     "item_ids": {"type": "array", "items": {"type": "integer"}},
                     "headline": {"type": "string"},
                     "what_happened": {"type": "string"},
-                    "why_question": {"type": "string"},
-                    "business_reason_hypothesis": {"type": "string"},
+                    "hook_question": {"type": "string"},
+                    "family": {"type": "string", "enum": ["geopolitics", "natural", "history", "business", "viral"]},
+                    "kind": {"type": "string", "enum": ["news", "evergreen"]},
+                    "story_angle": {"type": "string"},
+                    "format_hint": {"type": "string", "enum": ["map", "character", "mixed"]},
+                    "places": {"type": "array", "items": {"type": "string"}},
                     "yt_query": {"type": "string"},
                     "trends_match": {"type": "string"},
-                    "scores": {
-                        "type": "object",
-                        "properties": {k: {"type": "integer"} for k in
-                                       ("india_relevance", "curiosity", "clear_why", "safety")},
-                        "required": ["india_relevance", "curiosity", "clear_why", "safety"],
-                    },
+                    "scores": {"type": "object", "properties": {k: {"type": "integer"} for k in PICK_SCORES},
+                               "required": PICK_SCORES},
                     "related_long_topic": {"type": "string"},
                     "risk_notes": {"type": "string"},
                 },
-                "required": ["item_ids", "headline", "what_happened", "why_question", "business_reason_hypothesis",
-                             "yt_query", "trends_match", "scores", "related_long_topic", "risk_notes"],
+                "required": ["item_ids", "headline", "what_happened", "hook_question", "family", "kind",
+                             "story_angle", "format_hint", "places", "yt_query", "trends_match", "scores",
+                             "related_long_topic", "risk_notes"],
             },
         }
     },
@@ -220,46 +300,76 @@ def recent_titles(days: int = 14) -> list[str]:
     return [t for t in out if t]
 
 
-PER_SOURCE = 30  # newest headlines kept per source, so big English feeds don't crowd out Hindi ones
+PER_SOURCE = 30  # newest headlines kept per source, so the big feeds don't crowd out the rest
 
 
-def discover_news(n: int = 5, hours: int = 30, max_items: int = 350, shortlist: int = 10) -> "Run":
+def gather_signals(hours: int = 30, max_items: int = 300) -> dict:
+    """Everything the ranker sees, collected by code (no AI): headlines, Wikipedia most-viewed, on this day,
+    Google Trends, YouTube most popular. Every source is optional: a failing one is reported and skipped."""
     from pipeline.common import youtube
 
     per: dict[str, int] = {}
+    news, per_source = fetch_news(hours)
     items = []
-    for it in fetch_news(hours):  # already newest first
+    for it in news:  # already newest first
         per[it["source"]] = per.get(it["source"], 0) + 1
         if per[it["source"]] <= PER_SOURCE:
-            items.append(it)
+            items.append({**it, "type": "news"})
     items = items[:max_items]
+    for w in fetch_wiki_top():
+        items.append({"type": "wiki_top", "source": "Wikipedia most-viewed", "publisher": "Wikipedia",
+                      "title": w["title"], "summary": f"{w['views']:,} views on {w['date']}", "link": w["link"],
+                      "hours_ago": None, "published": "", "also": []})
+    for ev in fetch_on_this_day():
+        items.append({"type": "on_this_day", "source": "On this day", "publisher": "Wikipedia",
+                      "title": f"{ev['date']} {ev['year']} ({ev['years_ago']} years ago): {ev['text']}",
+                      "summary": "", "link": ev["link"], "hours_ago": None, "published": "", "also": []})
     for i, it in enumerate(items, 1):
         it["id"] = i
-    hindi = sum("(Hindi)" in it["source"] or "Hindi" in it["source"] for it in items)
-    print(f"  {len(items)} distinct headlines from the last {hours}h ({hindi} Hindi)")
-    if not items:
-        raise SystemExit("No headlines found: check the internet connection or the feeds.")
     trends = fetch_trends()
-    lines = [f"[{it['id']}] ({it['source']}, {it['hours_ago']}h ago) {it['title']}"
-             + (f" — {it['summary']}" if it["summary"] else "") for it in items]
+    yt, popular = None, []
+    try:
+        yt = youtube.client(interactive=False)
+        popular = fetch_youtube_popular(yt)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ! YouTube unavailable, ranking without it: {str(e)[:150]}")
+    counts = {**per_source, "Wikipedia most-viewed": sum(i["type"] == "wiki_top" for i in items),
+              "On this day": sum(i["type"] == "on_this_day" for i in items),
+              "Google Trends": len(trends), "YouTube most popular": len(popular)}
+    return {"items": items, "trends": trends, "popular": popular, "counts": counts, "yt": yt}
+
+
+def _signal_line(it: dict) -> str:
+    if it["type"] == "news":
+        age = f", {it['hours_ago']}h ago" if it["hours_ago"] is not None else ""
+        src = it["publisher"] or it["source"]
+        return f"[{it['id']}] ({src}{age}) {it['title']}" + (f" — {it['summary']}" if it["summary"] else "")
+    if it["type"] == "wiki_top":
+        return f"[{it['id']}] (Wikipedia most-viewed, {it['summary']}) {it['title']}"
+    return f"[{it['id']}] (On this day) {it['title']}"
+
+
+def discover_news(n: int = 5, hours: int = 30, shortlist: int = 10) -> "Run":
+    sig = gather_signals(hours)
+    items, trends, popular, yt = sig["items"], sig["trends"], sig["popular"], sig["yt"]
+    print("  Signals: " + ", ".join(f"{k} {v}" for k, v in sig["counts"].items()))
+    if not any(it["type"] == "news" for it in items):
+        raise SystemExit("No headlines found: check the internet connection or the feeds.")
     prompt = prompts.load(
         "news_ranker", TODAY=f"{datetime.now(IST):%Y-%m-%d}", N=shortlist,
         RECENT="\n".join(f"- {t}" for t in recent_titles()) or "- (none yet)",
-        TRENDS="\n".join(f"- {t['term']} ({t['traffic']} searches) — {t['news']}" for t in trends) or "- (unavailable)",
-        ITEMS="\n".join(lines))
+        TRENDS="\n".join(f"- [{t['geo']}] {t['term']} ({t['traffic']} searches) — {t['news']}" for t in trends)
+        or "- (unavailable)",
+        YOUTUBE="\n".join(f"- [{p['region']}] {p['title']} ({p['channel']}, {_fmt_views(p['views'])} views)"
+                          for p in popular[:45]) or "- (unavailable)",
+        ITEMS="\n".join(_signal_line(it) for it in items))
     run = new_run("discover", "news")
     run.write_json("headlines.json", items)
-    run.write_json("trends.json", trends)
+    run.write_json("signals.json", {"trends": trends, "youtube_popular": popular, "counts": sig["counts"]})
     run.set_stage("discover", "running")
-    r = ask_gemini(prompt, system="You are a sharp, careful business news editor.", search=False,
-                   schema=RANK_SCHEMA, stage="discover_news", run=run)
+    r = ask_gemini(prompt, system="You are a sharp, careful story editor for a world-explainer channel.",
+                   search=False, schema=RANK_SCHEMA, stage="discover_news", run=run)
 
-    # Measure real interest on YouTube for each shortlisted story.
-    try:
-        yt = youtube.client(interactive=False)
-    except Exception as e:  # noqa: BLE001
-        print(f"  ! YouTube unavailable, ranking without it: {e}")
-        yt = None
     by_id = {it["id"]: it for it in items}
     picks = []
     for p in r.data["picks"][:shortlist]:
@@ -267,13 +377,16 @@ def discover_news(n: int = 5, hours: int = 30, max_items: int = 350, shortlist: 
         for i in p["item_ids"]:
             it = by_id.get(i)
             if it:
-                srcs += [{key: it[key] for key in ("source", "publisher", "title", "link", "published")}] + it["also"]
-        interest = {"score": 0, "top5_views": 0, "videos": 0, "query": p["yt_query"], "top_video": None}
+                srcs += [{key: it.get(key, "") for key in SRC_KEYS}] + it["also"]
+        evergreen = p["kind"] == "evergreen"
+        interest = {"score": 0, "top5_views": 0, "videos": 0, "query": p["yt_query"], "top_video": None,
+                    "days": 365 if evergreen else 7}
         if yt and p["yt_query"].strip():
             try:
-                interest = youtube_interest(yt, p["yt_query"])
+                interest = youtube_interest(yt, p["yt_query"], days=365 if evergreen else 7,
+                                            bands=INTEREST_BANDS_EVERGREEN if evergreen else INTEREST_BANDS)
             except Exception as e:  # noqa: BLE001 — quota or network
-                print(f"  ! YouTube interest failed for '{p['yt_query']}': {e}")
+                print(f"  ! YouTube interest failed for '{p['yt_query']}': {str(e)[:120]}")
         trend_bonus = 1 if p["trends_match"].strip() else 0
         p.update(sources=srcs, interest=interest, trend_bonus=trend_bonus,
                  total=sum(p["scores"].values()) + interest["score"] + trend_bonus)
@@ -283,15 +396,20 @@ def discover_news(n: int = 5, hours: int = 30, max_items: int = 350, shortlist: 
     picks = picks[:n]
     for rank, p in enumerate(picks, 1):
         p["rank"] = rank
-    run.write_json("candidates.json", {"created": now_ist(), "hours": hours, "picks": picks, "trends": trends})
+    run.write_json("candidates.json", {"created": now_ist(), "hours": hours, "picks": picks, "trends": trends,
+                                       "counts": sig["counts"]})
     run.write_file("candidates.md", _candidates_md(picks))
     run.set_stage("discover", "done", picks=len(picks), backend=r.backend)
     print(f"\n  Saved {run.path.relative_to(config.ROOT)}/candidates.md\n")
     for p in picks:
-        print(f"  {p['rank']}. [{p['total']}/26] {p['why_question']}\n"
-              f"     YouTube this week: {_fmt_views(p['interest']['top5_views'])} views ('{p['interest']['query']}')"
-              + (f" · Trends: {p['trends_match']}" if p["trends_match"] else ""))
+        print(f"  {p['rank']}. [{p['total']}/{MAX_TOTAL}] {p['hook_question']}  ({p['family']}, {p['kind']}, "
+              f"{p['format_hint']})\n"
+              f"     YouTube ({p['interest']['days']}d): {_fmt_views(p['interest']['top5_views'])} views "
+              f"('{p['interest']['query']}')" + (f" · Trends: {p['trends_match']}" if p["trends_match"] else ""))
     return run
+
+
+FAMILY_ICONS = {"geopolitics": "🌍", "natural": "🌀", "history": "📜", "business": "💰", "viral": "🔥"}
 
 
 def ask_pick(run, wait_min: int | None = None) -> int | None:
@@ -302,9 +420,11 @@ def ask_pick(run, wait_min: int | None = None) -> int | None:
     picks = run.read_json("candidates.json")["picks"]
     lines = [f"🗞️ Today's Short: pick a story (waiting {wait_min} min)\n"]
     for p in picks:
-        lines.append(f"{p['rank']}. {p['why_question']}\n"
+        q = p.get("hook_question") or p.get("why_question", "")
+        lines.append(f"{p['rank']}. {FAMILY_ICONS.get(p.get('family', ''), '•')} {q}\n"
                      f"   {p['headline']}\n"
-                     f"   Score {p['total']}/26 · YouTube this week: {_fmt_views(p['interest']['top5_views'])} views"
+                     f"   {p.get('format_hint', '?')} video · {p.get('kind', 'news')} · score {p['total']}/{MAX_TOTAL}"
+                     f" · YouTube: {_fmt_views(p['interest']['top5_views'])} views"
                      + (f" · 🔥 Trends: {p['trends_match']}" if p["trends_match"] else ""))
     choice = telegram.ask_choice("\n\n".join(lines), len(picks), wait_s=wait_min * 60)
     data = run.read_json("candidates.json")
@@ -316,24 +436,27 @@ def ask_pick(run, wait_min: int | None = None) -> int | None:
 
 def _candidates_md(picks: list[dict]) -> str:
     out = [f"# Today's Short candidates ({datetime.now(IST):%d %b %Y})", "",
-           "Score out of 26 = Gemini's India relevance + curiosity + clear why + safety (each /5) "
-           "+ YouTube interest this week (/5) + 1 if it matches a Google Trends India search.", ""]
+           f"Score out of {MAX_TOTAL} = Gemini's curiosity + global interest + clear story + visual + evergreen + "
+           "safety (each /5) + YouTube interest (/5; last 7 days for news, last year for evergreen) "
+           "+ 1 if it matches a Google Trends search.", ""]
     for p in picks:
         s, it = p["scores"], p["interest"]
         out += [
-            f"## {p['rank']}. {p['why_question']}",
+            f"## {p['rank']}. {FAMILY_ICONS.get(p['family'], '')} {p['hook_question']}",
             f"**{p['headline']}**  ",
-            f"Score {p['total']}/26 (India {s['india_relevance']}, curiosity {s['curiosity']}, "
-            f"clear why {s['clear_why']}, safety {s['safety']}, YouTube {it['score']}, trends +{p['trend_bonus']})",
+            f"{p['family']} · {p['kind']} · {p['format_hint']} video · places: {', '.join(p['places']) or '-'}  ",
+            f"Score {p['total']}/{MAX_TOTAL} (" + ", ".join(f"{k.replace('_', ' ')} {s[k]}" for k in PICK_SCORES)
+            + f", YouTube {it['score']}, trends +{p['trend_bonus']})",
             "",
             f"- **What happened:** {p['what_happened']}",
-            f"- **Likely reason:** {p['business_reason_hypothesis']}",
-            f"- **YouTube this week** (`{it['query']}`): {_fmt_views(it['top5_views'])} views on the top 5 videos"
+            f"- **Story angle:** {p['story_angle']}",
+            f"- **YouTube, last {it.get('days', 7)} days** (`{it['query']}`): {_fmt_views(it['top5_views'])} views on "
+            "the top 5 videos"
             + (f"; biggest: [{it['top_video']['title']}]({it['top_video']['url']}) "
                f"({_fmt_views(it['top_video']['views'])})" if it.get("top_video") else ""),
         ]
         if p["trends_match"]:
-            out.append(f"- **🔥 Google Trends India:** {p['trends_match']}")
+            out.append(f"- **🔥 Google Trends:** {p['trends_match']}")
         if p["related_long_topic"]:
             out.append(f"- **Links to long video:** {p['related_long_topic']}")
         if p["risk_notes"]:

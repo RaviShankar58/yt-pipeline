@@ -34,8 +34,10 @@ def topic_from_news(rank: int, discover_id: str | None) -> dict:
     p = next((x for x in picks if x["rank"] == rank), None)
     if not p:
         raise SystemExit(f"No candidate #{rank} in {d.id}")
-    return {"kind": "short", "title": p["why_question"], "question": p["headline"],
-            "angle": p["business_reason_hypothesis"], "context": p["what_happened"],
+    # v2 picks have hook_question / story_angle; v1 (Hindi) picks had why_question / business_reason_hypothesis
+    return {"kind": "short", "title": p.get("hook_question") or p["why_question"], "question": p["headline"],
+            "angle": p.get("story_angle") or p.get("business_reason_hypothesis", ""), "context": p["what_happened"],
+            "family": p.get("family", ""), "format_hint": p.get("format_hint", ""), "places": p.get("places", []),
             "sources": p["sources"], "risk_notes": p["risk_notes"],
             "related_long_topic": p["related_long_topic"], "origin": {"type": "news", "ref": f"{d.id}#{rank}"}}
 
@@ -80,8 +82,11 @@ def pack_md(run: Run) -> str:
         f"**Question:** {topic['question']}  ",
         f"**Answer in one line:** {data['answer_in_one_line']}",
         "",
-        f"**Fact-check:** ✅ {n['verified']} verified · ⚠️ {n['weak']} weak · ❌ {n['false']} false "
-        f"(of {len(claims)} claims)  ",
+        (f"**Facts:** {len(claims)} researched claims, labelled by code ({sum(bool(c['verification'].get('flags')) for c in claims)} "
+         "with a ⚠ label). Every fact the script uses is checked by Gemini with a fresh Google search after the "
+         "script's revision.  " if n["unchecked"] else
+         f"**Fact-check:** ✅ {n['verified']} verified · ⚠️ {n['weak']} weak · ❌ {n['false']} false "
+         f"(of {len(claims)} claims; {sum(verify_stage.level(c) == 'full' for c in claims)} had the full check)  "),
         f"**Model time:** {minutes:.0f} min · **Cost now:** ₹0 (subscriptions) · "
         f"**Fact-check cost if on option A (API):** ₹{claude_inr:.0f}",
         "",
@@ -92,11 +97,16 @@ def pack_md(run: Run) -> str:
     for s in data["sections"]:
         out += [f"### {s['heading']}", s["notes"], ""]
 
-    icon = {"verified": "✅", "weak": "⚠️", "false": "❌"}
+    icon = {"verified": "✅", "weak": "⚠️", "false": "❌", "unchecked": "🔹"}
     out += ["## Claims", "",
-            "Only ✅ claims can go into the script. ⚠️ ones need fixing or a better source; ❌ ones are dropped.", "",
-            "| | Id | Claim | Source | Checker's note |", "|---|---|---|---|---|"]
-    order = {"false": 0, "weak": 1, "verified": 2}
+            ("🔹 = researched; the note shows what our code found (quote on the page or not, Wikipedia, opinion "
+             "piece, old source). The writer prefers facts without a ⚠ label, and every fact the script uses is "
+             "checked by Gemini with a fresh Google search before recording." if n["unchecked"] else
+             "Only ✅ claims can go into the script. ⚠️ ones need fixing or a better source; ❌ ones are dropped. "
+             "**Quick** = checked against its source page's text only (no browsing); every fact the script uses then "
+             "gets the **full** check (Claude browses to confirm it) before anything is recorded."), "",
+            "| | Id | Check | Claim | Source | Checker's note |", "|---|---|---|---|---|---|"]
+    order = {"false": 0, "weak": 1, "unchecked": 2, "verified": 3}
     for c in sorted(claims, key=lambda c: (order[c["verification"]["verdict"]], int(c["id"][1:]))):
         v = c["verification"]
         note = v["reason"]
@@ -106,7 +116,8 @@ def pack_md(run: Run) -> str:
         if v.get("evidence_url") and v["evidence_url"] != c["source_url"]:
             src += f" · checked: [{verify_stage._domain(v['evidence_url'])}]({v['evidence_url']})"
         cell = lambda s: s.replace("|", "/").replace("\n", " ")  # noqa: E731
-        out.append(f"| {icon[v['verdict']]} | {c['id']} | {cell(c['claim'])} | {src} | {cell(note)} |")
+        lvl = {"full": "full", "screen": "quick", "label": "labels", "factcheck": "fact check"}.get(verify_stage.level(c), "")
+        out.append(f"| {icon[v['verdict']]} | {c['id']} | {lvl} | {cell(c['claim'])} | {src} | {cell(note)} |")
 
     if data["open_questions"]:
         out += ["", "## Open questions", *[f"- {q}" for q in data["open_questions"]]]

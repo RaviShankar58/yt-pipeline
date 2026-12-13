@@ -81,6 +81,8 @@ def per_kind_summary() -> dict:
     """Average option-A (API) cost per finished run, by kind (short / long), split by stage."""
     out: dict = {}
     for st_path in RUNS_DIR.glob("*/status.json"):
+        if "__" in st_path.parent.name:  # archives and test copies aren't videos
+            continue
         st = json.loads(st_path.read_text(encoding="utf-8"))
         kind = st.get("kind")
         if kind not in ("short", "long") or st.get("stages", {}).get("verify", {}).get("state") != "done":
@@ -88,7 +90,7 @@ def per_kind_summary() -> dict:
         k = out.setdefault(kind, {"runs": 0, "by_stage": defaultdict(float), "total": 0.0})
         k["runs"] += 1
         for c in st.get("llm_calls", []):
-            if c["stage"].startswith("plant_test") or c["stage"].endswith("plant_test"):
+            if "plant_" in c["stage"]:
                 continue  # tests aren't part of a normal video
             k["by_stage"][c["stage"]] += c.get("api_equivalent_usd") or 0
             k["total"] += c.get("api_equivalent_usd") or 0

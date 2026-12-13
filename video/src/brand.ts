@@ -24,6 +24,6 @@ export const brand = {
   handle: "@SimplifiedByRavi",
   // Logo used everywhere (top bar, end card): "S" (old) or an R option: "rupee" | "bubble" | "bars" | "spark".
   logo: "spark" as "S" | "rupee" | "bubble" | "bars" | "spark",
-  tagline: "Har cheez ke peeche ka business, simple bhasha mein.",
+  tagline: "What happened, why, and how.", // v2 (2026-12-13); v1 Hindi: "Har cheez ke peeche ka business, simple bhasha mein."
   taglineHi: "हर चीज़ के पीछे का बिज़नेस, सिंपल भाषा में।",
 };

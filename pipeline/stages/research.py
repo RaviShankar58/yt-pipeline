@@ -53,15 +53,17 @@ RESEARCH_SCHEMA = {
 
 FORMATS = {
     "short": dict(
-        FORMAT='45–60 second YouTube Short called "Kyun hua?"',
-        FORMAT_GUIDANCE="- This is a Short: what happened, the ONE business reason behind it, and what it means "
-                        "for the viewer. Go deep on that one reason rather than wide.",
-        CLAIM_RANGE="8–14",
+        FORMAT="YouTube Short (65–75 seconds, up to 90 if the story needs it; one story told simply)",
+        FORMAT_GUIDANCE="- This is a Short: one story. What happened, how or why it works (the key steps), who is "
+                        "affected, and what's next. Go deep on the one mechanism rather than wide, and find the "
+                        "places involved and one surprising fact for the twist.",
+        CLAIM_RANGE="10–16",
     ),
     "long": dict(
-        FORMAT='8–12 minute YouTube explainer called "Kaise kaam karta hai?"',
-        FORMAT_GUIDANCE="- This is a long video in this order: hook question → what people assume → how it actually "
-                        "works → the numbers (things we can chart) → the hidden twist → what it means for the viewer. "
+        FORMAT="long YouTube explainer (2.5–5 minutes, one story told in chapters)",
+        FORMAT_GUIDANCE="- This is a long video in this order: the story opening → background (how it started) → how "
+                        "it works or how it unfolded, step by step → the numbers (things we can chart or map) → the "
+                        "twist → who is affected and what happens next. "
                         "Cover every part, and find numbers that can become charts (trends over several years, "
                         "shares of a whole, comparisons).",
         CLAIM_RANGE="25–40",
@@ -79,6 +81,8 @@ def topic_block(topic: dict) -> str:
         lines.append(f"Angle to test (may be wrong; confirm or reject it): {topic['angle']}")
     if topic.get("context"):
         lines.append(f"Context: {topic['context']}")
+    if topic.get("places"):
+        lines.append("Places involved (first guess): " + ", ".join(topic["places"]))
     if topic.get("hints"):
         lines.append("Likely sources: " + "; ".join(topic["hints"]))
     if topic.get("sources"):

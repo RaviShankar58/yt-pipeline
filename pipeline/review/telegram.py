@@ -72,6 +72,20 @@ def send_audio(path: Path, title: str = "") -> dict:
                                  files={"audio": (path.name, f)}, timeout=120))
 
 
+def send_photo(path: Path, caption: str = "") -> dict:
+    """An image as a photo (Telegram compresses it; for looking at)."""
+    with open(path, "rb") as f:
+        return _ok(_post("sendPhoto", data={"chat_id": _chat(), "caption": caption[:1024]},
+                         files={"photo": (path.name, f)}, timeout=120))
+
+
+def send_document(path: Path, caption: str = "") -> dict:
+    """A file as it is (no compression; e.g. a logo to upload in YouTube Studio)."""
+    with open(path, "rb") as f:
+        return _ok(_post("sendDocument", data={"chat_id": _chat(), "caption": caption[:1024]},
+                         files={"document": (path.name, f)}, timeout=120))
+
+
 def send_video(path: Path, caption: str, buttons: list[list[dict]] | None = None) -> dict:
     data = {"chat_id": _chat(), "caption": caption[:1024], "supports_streaming": "true"}
     if buttons:
@@ -150,6 +164,17 @@ def ask_choice(text: str, n: int, wait_s: int = 3600) -> int | None:
     msg = send_text(text, buttons)
     answers = {str(i): f"Picked #{i} ✅" for i in range(1, n + 1)} | {"0": "Skipping today"}
     code, _ = _wait_for_tap(token, msg["message_id"], offset, wait_s, answers)
+    return None if code is None else int(code)
+
+
+def ask_buttons(text: str, labels: list[str], wait_s: int = 1800) -> int | None:
+    """Send a message with one button per label. Returns the tapped label's index, None on timeout."""
+    token = secrets.token_hex(4)
+    buttons = [[{"text": label, "callback_data": f"{i}:{token}"}] for i, label in enumerate(labels)]
+    offset = _latest_offset()
+    msg = send_text(text, buttons)
+    code, _ = _wait_for_tap(token, msg["message_id"], offset, wait_s,
+                            {str(i): f"{label} ✓" for i, label in enumerate(labels)})
     return None if code is None else int(code)
 
 

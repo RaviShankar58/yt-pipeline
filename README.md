@@ -1,7 +1,7 @@
 # Simplified By Ravi: automated YouTube pipeline
 
 An AI pipeline that makes **Hindi/Hinglish business-explainer videos** for the YouTube channel
-[**Simplified By Ravi** (@SimplifiedByRavi)](https://www.youtube.com/@SimplifiedByRavi).
+[**Simplified By Ravi** (@SimplifiedByRavi)](https://www.youtube.com/@SimplifiedByRavi) (to be renamed Planet Simplified, about 2026-12-20).
 
 > *Har cheez ke peeche ka business, simple bhasha mein.*
 > The business behind the things Indians use every day, and the news they see.
@@ -14,7 +14,8 @@ visuals, render the video and upload it. **Nothing goes public until the owner a
 ## Features
 
 - **Daily news Shorts ("Kyun hua?")**: scans Indian business news, ranks the top 5 stories and asks on Telegram which one to make.
-- **Fact-checked research**: every claim carries a source URL and a supporting quote, and each source is re-opened to confirm it. Claims it can't confirm never reach the script.
+- **Fact-checked scripts**: every researched claim carries a source URL and a supporting quote, and code labels weak ones. Every fact the script states is checked by a fresh Gemini call with Google Search, and the final edit fixes or drops what fails.
+- **Owner's playbook** (`playbook.md`): the owner's rules, examples and review notes, read before every video, so each video learns from the last.
 - **Multi-model scriptwriting**: Claude drafts, Gemini critiques, Claude revises, then a final Claude editing pass. Code checks the numbers, the example math and the length.
 - **Two-character format**: *Tinku* asks the question, *Pinku* explains it. Each character has its own Hindi voice, poses and reactions.
 - **Code-rendered video**: [Remotion](https://www.remotion.dev/) templates (1080×1920) with headline cards, number panels, cause→effect chains, stock footage, captions, background music and an end card.
@@ -46,7 +47,7 @@ flowchart LR
 |---|---|---|
 | 1 | **Discover**: English and Hindi business feeds, YouTube search demand, Google Trends | `candidates.json` |
 | 2 | **Research**: web search and page reading, primary sources preferred | `research.md`, `claims.json` |
-| 3 | **Verify**: re-opens every source, marks claims verified / weak / false | `claims.verified.json` |
+| 3 | **Verify**: code labels each claim (quote found? Wikipedia? opinion? old?); the script's facts are checked by Gemini in step 4 | `claims.verified.json` |
 | 4 | **Script**: Hinglish dialogue split into scenes, with title, description and tags | `script.json` |
 | 5 | **Voice**: one clip per line, loudness-matched, timed pauses | `voice.wav` |
 | 6 | **Visuals**: one relevant stock clip per scene, with fallbacks | `visuals/`, `visuals.json` |

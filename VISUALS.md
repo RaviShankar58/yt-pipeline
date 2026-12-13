@@ -1,5 +1,7 @@
 # VISUALS: how a Short looks (design spec)
 
+> **v1 spec, partly replaced (2026-12-13).** [`PLAN.md`](PLAN.md) v2 §3.4–3.5 now decides the look: every line acted out, a layout per scene, characters only when a scene needs them, varied openings and endings, map videos, English. **Still valid from this file:** the style 4 characters, no lip movement, the speaker pop, quiet music rules, headline cards drawn by us. **Replaced:** the fixed layout (§2) with both characters parked at the bottom, the hook always being Tinku over headline cards, and the fixed "Samjha? / Haan / subscribe" ending.
+
 Status: **draft for your review** (2026-12-06). Decisions so far: logo 4 (spark R); end card kept; two characters **Tinku** (asks) & **Pinku** (explains), waist-up, stylised 3D (style 4), same age, different casual clothes; two voices; a random "samjha? / haan / subscribe" ending; visuals = code-made graphics + characters as the base, Antigravity illustrations for key scenes, stock as fallback, real photos later; very quiet background music. Character details: `assets/characters/GUIDE.md`.
 
 ## 1. The format: a two-character "Kyun hua?"
